@@ -4019,45 +4019,95 @@
       "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/d5821bbaa6b4ca9.jpg",
       "sourceDateText": "2027年01月28日 周四 19:30-21:30",
       "detailType": ""
+    },
+    {
+      "id": "manual-ff592e2396",
+      "title": "谭咏麟与您《刻骨铭心》巡回演唱会-厦门站",
+      "category": "concert",
+      "start": "2026-12-19T19:00:00+08:00",
+      "end": "2026-12-20T22:15:00+08:00",
+      "address": "厦门 翔安区 厦门奥林匹克体育中心体育馆（凤凰体育馆）",
+      "district": "翔安区",
+      "venue": "厦门奥林匹克体育中心·凤凰体育馆",
+      "priceMin": 380,
+      "priceText": "380/580/780/980/1180元",
+      "summary": "谭咏麟与您《刻骨铭心》巡回演唱会-厦门站。具体场次与入场条件请以原始页面及主办方最新说明为准。",
+      "tags": [],
+      "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
+      "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
+      "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
+      "updatedAt": "2026-12-06T07:54:36.105Z",
+      "posterUrl": "",
+      "sourceDateText": "12月19-20日 19:00-22:15",
+      "dateNote": "",
+      "detailType": "音乐-演唱会"
+    },
+    {
+      "id": "manual-d48becdbc7",
+      "title": "2026周传雄「念念不忘·再遇见plus」巡回演唱会-厦门站",
+      "category": "concert",
+      "start": "2026-12-12T19:00:00+08:00",
+      "end": "2026-12-12T22:15:00+08:00",
+      "address": "厦门 翔安区 厦门奥林匹克体育中心-白鹭体育场",
+      "district": "翔安区",
+      "venue": "厦门奥林匹克体育中心·白鹭体育场",
+      "priceMin": 380,
+      "priceText": "380/480/580/680/880/1080元",
+      "summary": "2026周传雄「念念不忘·再遇见plus」巡回演唱会-厦门站。具体场次与入场条件请以原始页面及主办方最新说明为准。",
+      "tags": [],
+      "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
+      "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
+      "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
+      "updatedAt": "2026-12-06T07:54:36.105Z",
+      "posterUrl": "",
+      "sourceDateText": "12月12日 19:00-22:15",
+      "dateNote": "",
+      "detailType": "音乐-演唱会"
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-05T08:04:12.970Z",
-    "lastSuccessAt": "2026-12-05T08:04:12.970Z",
-    "lastAttemptAt": "2026-12-05T08:04:12.970Z",
-    "windowStart": "2026-12-05T00:00:00+08:00",
-    "windowEnd": "2027-02-05T23:59:59+08:00",
+    "collectedAt": "2026-12-06T07:54:36.106Z",
+    "lastSuccessAt": "2026-12-06T07:54:36.106Z",
+    "lastAttemptAt": "2026-12-06T07:54:36.106Z",
+    "windowStart": "2026-12-06T00:00:00+08:00",
+    "windowEnd": "2027-02-04T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "partial",
-        "count": 150,
-        "message": "读取 16/16 个列表分页，155 条列表；137 条详情成功。1 次详情读取失败，相关条目保留列表信息。覆盖已公开收录活动，不代表厦门全部活动；日期区间不等于逐日排期。",
-        "checkedAt": "2026-12-05T07:57:35.012Z",
-        "cacheRetained": true,
-        "lastSuccessAt": "2026-12-05T07:57:35.012Z"
+        "count": 432,
+        "message": "识别到 432 条链接，但没有新增可确定日期的活动；旧数据已保留。",
+        "checkedAt": "2026-12-06T07:54:36.041Z",
+        "detailParsed": 0,
+        "detailSkipped": 0
+      },
+      {
+        "name": "人工补录·演唱会",
+        "status": "ok",
+        "count": 2,
+        "message": "读取补录表：新增 2 条，更新 0 条。",
+        "checkedAt": "2026-12-06T07:54:36.105Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
         "status": "ok",
         "count": 1,
-        "message": "检查 5 条展览链接，1 条展期与未来两个月相交。未公开的地点与票价保持未知。",
-        "checkedAt": "2026-12-05T08:04:12.965Z",
-        "lastSuccessAt": "2026-12-05T08:04:12.965Z"
+        "message": "本轮未重新抓取，沿用上次记录。",
+        "checkedAt": "2026-12-05T08:04:12.965Z"
       },
       {
         "name": "厦门市文旅局·演艺资讯",
         "status": "ok",
         "count": 0,
-        "message": "检查最近 3 期资讯；0 条时间明确且在窗口内。过期资讯与无法确定场次的内容不进入推荐。",
-        "checkedAt": "2026-12-05T07:59:34.323Z",
-        "lastSuccessAt": "2026-12-05T07:59:34.323Z"
+        "message": "本轮未重新抓取，沿用上次记录。",
+        "checkedAt": "2026-12-05T07:59:34.323Z"
       }
     ],
     "refreshing": false,
-    "total": 151,
+    "total": 153,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
-    "refreshIntervalHours": 6
+    "refreshIntervalHours": 6,
+    "automation": "GitHub Actions + GitHub Pages"
   }
 }
