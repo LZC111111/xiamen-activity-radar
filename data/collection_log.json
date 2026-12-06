@@ -1,12 +1,12 @@
 {
-  "runAt": "2026-12-06T12:44:49.789Z",
+  "runAt": "2026-12-06T18:35:23.718Z",
   "total": 153,
   "douban": {
     "name": "豆瓣同城·厦门",
     "status": "partial",
     "count": 432,
     "message": "识别到 432 条链接，但没有新增可确定日期的活动；旧数据已保留。",
-    "checkedAt": "2026-12-06T12:44:49.701Z",
+    "checkedAt": "2026-12-06T18:35:23.617Z",
     "detailParsed": 0,
     "detailSkipped": 0
   },
@@ -15,6 +15,6 @@
     "status": "ok",
     "count": 2,
     "message": "读取补录表：新增 0 条，更新 2 条。",
-    "checkedAt": "2026-12-06T12:44:49.786Z"
+    "checkedAt": "2026-12-06T18:35:23.715Z"
   }
 }
