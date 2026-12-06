@@ -4036,7 +4036,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-06T07:54:36.105Z",
+      "updatedAt": "2026-12-06T12:44:49.786Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -4058,7 +4058,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-06T07:54:36.105Z",
+      "updatedAt": "2026-12-06T12:44:49.786Z",
       "posterUrl": "",
       "sourceDateText": "12月12日 19:00-22:15",
       "dateNote": "",
@@ -4066,9 +4066,9 @@
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-06T07:54:36.106Z",
-    "lastSuccessAt": "2026-12-06T07:54:36.106Z",
-    "lastAttemptAt": "2026-12-06T07:54:36.106Z",
+    "collectedAt": "2026-12-06T12:44:49.786Z",
+    "lastSuccessAt": "2026-12-06T12:44:49.786Z",
+    "lastAttemptAt": "2026-12-06T12:44:49.786Z",
     "windowStart": "2026-12-06T00:00:00+08:00",
     "windowEnd": "2027-02-04T23:59:59+08:00",
     "sources": [
@@ -4077,7 +4077,7 @@
         "status": "partial",
         "count": 432,
         "message": "识别到 432 条链接，但没有新增可确定日期的活动；旧数据已保留。",
-        "checkedAt": "2026-12-06T07:54:36.041Z",
+        "checkedAt": "2026-12-06T12:44:49.701Z",
         "detailParsed": 0,
         "detailSkipped": 0
       },
@@ -4085,8 +4085,8 @@
         "name": "人工补录·演唱会",
         "status": "ok",
         "count": 2,
-        "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-06T07:54:36.105Z"
+        "message": "读取补录表：新增 0 条，更新 2 条。",
+        "checkedAt": "2026-12-06T12:44:49.786Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
