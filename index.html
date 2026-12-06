@@ -433,6 +433,8 @@
       return;
     }
     const sp=$('#simulate-panel');if(sp)sp.hidden=true;
+    const ex=$('.explore-section');if(ex)ex.hidden=false;
+    const searchSection=$('#search-section');if(searchSection)searchSection.hidden=false;
     $('#hero').hidden=state.page!=='discover';
 
     $('#preference-panel').hidden=state.page!=='recommend';
