@@ -4036,7 +4036,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-11T13:11:49.068Z",
+      "updatedAt": "2026-12-11T18:59:34.943Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -4058,7 +4058,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-11T13:11:49.068Z",
+      "updatedAt": "2026-12-11T18:59:34.943Z",
       "posterUrl": "",
       "sourceDateText": "12月12日 19:00-22:15",
       "dateNote": "",
@@ -4111,21 +4111,45 @@
       "sourceDateText": "12月12日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38213452",
+      "title": "跨年特别版《漂洋过海来看你》经典金曲演唱会·一人一首成名曲 厦门站",
+      "category": "culture",
+      "start": "2026-12-31T12:00:00+08:00",
+      "end": "2026-12-31T12:00:00+08:00",
+      "address": "跨年特别版《漂洋过海来看你》经典金曲演唱会·一人一首成名曲 厦门站 12月31日 19:30-21:00 ¥ 58.0",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "跨年特别版《漂洋过海来看你》经典金曲演唱会·一人一首成名曲 厦门站。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38213452/?icn=list-shopitem",
+      "bookingUrl": "https://www.douban.com/event/38213452/?icn=list-shopitem",
+      "updatedAt": "2026-12-11T18:59:17.744Z",
+      "posterUrl": "",
+      "sourceDateText": "12月31日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-11T13:11:49.068Z",
-    "lastSuccessAt": "2026-12-11T13:11:49.068Z",
-    "lastAttemptAt": "2026-12-11T13:11:49.068Z",
-    "windowStart": "2026-12-11T00:00:00+08:00",
-    "windowEnd": "2027-02-09T23:59:59+08:00",
+    "collectedAt": "2026-12-11T18:59:34.944Z",
+    "lastSuccessAt": "2026-12-11T18:59:34.944Z",
+    "lastAttemptAt": "2026-12-11T18:59:34.944Z",
+    "windowStart": "2026-12-12T00:00:00+08:00",
+    "windowEnd": "2027-02-10T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 448,
         "message": "读取列表页发现 448 条链接，新增 2 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-11T13:11:48.995Z",
+        "checkedAt": "2026-12-11T18:59:34.813Z",
         "detailParsed": 2,
         "detailSkipped": 0
       },
@@ -4134,7 +4158,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 0 条，更新 2 条。",
-        "checkedAt": "2026-12-11T13:11:49.068Z"
+        "checkedAt": "2026-12-11T18:59:34.943Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -4152,7 +4176,7 @@
       }
     ],
     "refreshing": false,
-    "total": 155,
+    "total": 156,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
