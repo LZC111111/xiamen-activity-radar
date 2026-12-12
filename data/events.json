@@ -4036,7 +4036,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-12T07:10:31.331Z",
+      "updatedAt": "2026-12-12T12:54:37.882Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -4058,7 +4058,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-12T07:10:31.331Z",
+      "updatedAt": "2026-12-12T12:54:37.882Z",
       "posterUrl": "",
       "sourceDateText": "12月12日 19:00-22:15",
       "dateNote": "",
@@ -4159,21 +4159,45 @@
       "sourceDateText": "12月13日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38225375",
+      "title": "NO.1001NIGHT 女子平安夜——我的性/别阅读分享",
+      "category": "culture",
+      "start": "2026-12-13T12:00:00+08:00",
+      "end": "2026-12-13T12:00:00+08:00",
+      "address": "NO.1001NIGHT 女子平安夜——我的性/别阅读分享 时间： 12月13日 周日 15:30-18:00 地点： 思明区\n            exerBar 费用： 38.0元(人均) 发起： 一只耳Anear 1人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "NO.1001NIGHT 女子平安夜——我的性/别阅读分享。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38225375/",
+      "bookingUrl": "https://www.douban.com/event/38225375/",
+      "updatedAt": "2026-12-12T12:54:16.889Z",
+      "posterUrl": "",
+      "sourceDateText": "12月13日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-12T07:10:31.331Z",
-    "lastSuccessAt": "2026-12-12T07:10:31.331Z",
-    "lastAttemptAt": "2026-12-12T07:10:31.331Z",
+    "collectedAt": "2026-12-12T12:54:37.883Z",
+    "lastSuccessAt": "2026-12-12T12:54:37.883Z",
+    "lastAttemptAt": "2026-12-12T12:54:37.883Z",
     "windowStart": "2026-12-12T00:00:00+08:00",
     "windowEnd": "2027-02-10T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
-        "status": "partial",
-        "count": 364,
-        "message": "读取列表页发现 364 条链接，新增 2 条；详情字段待人工核对。；第 1 页请求失败：ReadTimeout；第 2 页请求失败：ReadTimeout；第 3 页请求失败：ReadTimeout",
-        "checkedAt": "2026-12-12T07:10:31.226Z",
+        "status": "ok",
+        "count": 448,
+        "message": "读取列表页发现 448 条链接，新增 2 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-12T12:54:37.641Z",
         "detailParsed": 2,
         "detailSkipped": 0
       },
@@ -4182,7 +4206,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 0 条，更新 2 条。",
-        "checkedAt": "2026-12-12T07:10:31.331Z"
+        "checkedAt": "2026-12-12T12:54:37.882Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -4200,7 +4224,7 @@
       }
     ],
     "refreshing": false,
-    "total": 157,
+    "total": 158,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
