@@ -4036,7 +4036,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-12T01:04:41.542Z",
+      "updatedAt": "2026-12-12T07:10:31.331Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -4058,7 +4058,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-12T01:04:41.542Z",
+      "updatedAt": "2026-12-12T07:10:31.331Z",
       "posterUrl": "",
       "sourceDateText": "12月12日 19:00-22:15",
       "dateNote": "",
@@ -4135,22 +4135,46 @@
       "sourceDateText": "12月31日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38218856",
+      "title": "咖啡沙龙8｜AI时代不做被淘汰的人",
+      "category": "culture",
+      "start": "2026-12-13T12:00:00+08:00",
+      "end": "2026-12-13T12:00:00+08:00",
+      "address": "咖啡沙龙8｜AI时代不做被淘汰的人 时间： 12月13日 周日 14:30-17:30 地点： 湖里区\n            枋湖梧桐新城摩荷咖啡 费用： 48.0元(人均) 发起： 院长@哇呜晓院 1人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "咖啡沙龙8｜AI时代不做被淘汰的人。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38218856/",
+      "bookingUrl": "https://www.douban.com/event/38218856/",
+      "updatedAt": "2026-12-12T07:10:14.047Z",
+      "posterUrl": "",
+      "sourceDateText": "12月13日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-12T01:04:41.543Z",
-    "lastSuccessAt": "2026-12-12T01:04:41.543Z",
-    "lastAttemptAt": "2026-12-12T01:04:41.543Z",
+    "collectedAt": "2026-12-12T07:10:31.331Z",
+    "lastSuccessAt": "2026-12-12T07:10:31.331Z",
+    "lastAttemptAt": "2026-12-12T07:10:31.331Z",
     "windowStart": "2026-12-12T00:00:00+08:00",
     "windowEnd": "2027-02-10T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
-        "status": "ok",
-        "count": 448,
-        "message": "读取列表页发现 448 条链接，新增 1 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-12T01:04:41.442Z",
-        "detailParsed": 1,
+        "status": "partial",
+        "count": 364,
+        "message": "读取列表页发现 364 条链接，新增 2 条；详情字段待人工核对。；第 1 页请求失败：ReadTimeout；第 2 页请求失败：ReadTimeout；第 3 页请求失败：ReadTimeout",
+        "checkedAt": "2026-12-12T07:10:31.226Z",
+        "detailParsed": 2,
         "detailSkipped": 0
       },
       {
@@ -4158,7 +4182,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 0 条，更新 2 条。",
-        "checkedAt": "2026-12-12T01:04:41.542Z"
+        "checkedAt": "2026-12-12T07:10:31.331Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -4176,7 +4200,7 @@
       }
     ],
     "refreshing": false,
-    "total": 156,
+    "total": 157,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
