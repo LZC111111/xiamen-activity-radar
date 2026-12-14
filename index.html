@@ -62,6 +62,30 @@
 
   <div id="service-banner" class="service-banner" role="status" hidden></div>
 
+  <section id="overview-panel" class="overview-panel" aria-label="活动数据概览" hidden>
+    <div class="overview-top">
+      <div class="overview-intro">
+        <div class="section-kicker">数据速览</div>
+        <h2>这两个月，厦门有什么可以看</h2>
+        <p>下面的数字来自当前收录的活动，按日期窗口统计，具体时间以主办方消息为准。</p>
+      </div>
+      <div id="overview-stats" class="overview-stats"></div>
+    </div>
+    <div class="overview-grid">
+      <div class="overview-card">
+        <div class="overview-card-head"><strong>类型分布</strong><span>点条形筛选活动</span></div>
+        <div id="overview-types" class="overview-types"></div>
+      </div>
+      <div class="overview-card">
+        <div class="overview-card-head"><strong>近 30 天热度</strong><span>点格子看当天活动</span></div>
+        <div id="overview-heat" class="overview-heat"></div>
+        <div class="overview-heat-legend"><span>少</span><i class="heat-0"></i><i class="heat-1"></i><i class="heat-2"></i><i class="heat-3"></i><i class="heat-4"></i><span>多</span></div>
+        <p class="overview-heat-note">按活动日期是否覆盖当天统计，多日活动每天计入。</p>
+      </div>
+    </div>
+    <p id="overview-insight" class="overview-insight"></p>
+  </section>
+
   <section id="preference-panel" class="preference-panel" hidden>
     <div class="section-kicker">活动推荐</div><h1>你喜欢什么样的活动？<span>✦</span></h1><p>选感兴趣的类型和预算，合适的活动会排在前面。</p>
     <div class="persona-block"><div class="persona-kicker">先选一个身份，我们帮你挑</div><div id="persona-options" class="persona-options" aria-label="游客画像"></div><div class="persona-tip">选完会自动设好兴趣和预算，也可以继续在下面微调 ✦</div></div>

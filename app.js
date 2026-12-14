@@ -255,6 +255,55 @@
     const tags = [...new Set([event.district,price===0?'免费体验':null,start<today()&&end>=today()&&event.category==='exhibition'?'展期进行中':null,...(Array.isArray(event.tags)?event.tags:[])].filter(Boolean))].slice(0,2);
     return `<article class="event-card category-${esc(cat.id)}" style="animation-delay:${Math.min(index,8)*35}ms"><button class="card-main" data-open="${esc(event.id)}" aria-label="查看活动：${esc(event.title)}"><div class="event-poster"><span class="poster-label">${cat.english}</span><div class="poster-word">${cat.word.replace('\n','<br>')}</div><svg class="icon poster-icon" aria-hidden="true"><use href="#i-${cat.icon}"/></svg><span class="poster-tiny-star" aria-hidden="true">✦</span><span class="poster-category">${cat.label}</span><span class="poster-source">${esc(event.sourceName || '公开活动信息')}</span></div><div class="card-body"><h3>${esc(event.title)}</h3><div class="card-meta">${icon('calendar')}<span>${esc(dateLabel(event))}</span></div><div class="card-meta">${icon('pin')}<span>${esc(event.venue || event.address || '地点待确认')}</span></div><div class="card-tags">${tags.map(tag=>`<span class="card-tag">${esc(tag)}</span>`).join('')}${expired(event)?'<span class="card-expired">已结束</span>':''}</div><div class="card-footer">${priceHTML(event)}<span class="card-arrow">${icon('arrow')}</span></div>${state.page==='recommend'?`<div class="card-reason">${icon('spark')}<span>${esc(recommendation(event).reason)}</span></div>`:''}</div></button><button class="card-save ${favorites[event.id]?'saved':''}" data-save="${esc(event.id)}" aria-label="${favorites[event.id]?'取消收藏':'收藏这个活动'}" aria-pressed="${Boolean(favorites[event.id])}">${icon('heart')}</button></article>`;
   }
+  function renderOverview() {
+    const panel = $('#overview-panel');
+    if (!panel) return;
+    panel.hidden = state.page !== 'discover';
+    if (state.page !== 'discover') return;
+    if (state.loading || !state.events.length) {
+      panel.classList.add('overview-pending');
+      if (state.loading) $('#overview-stats').innerHTML = '';
+      return;
+    }
+    panel.classList.remove('overview-pending');
+    const from = windowStart(), to = windowEnd(), todayDay = today();
+    const active = state.events.filter(event => eventInRange(event, from, to));
+    const weekCount = active.filter(event => eventInRange(event, todayDay, dayAdd(todayDay, 6))).length;
+    const freeCount = active.filter(event => eventPrice(event) === 0).length;
+    const typeRows = CATEGORIES.filter(cat => cat.id !== 'all')
+      .map(cat => ({ ...cat, n: active.filter(event => event.category === cat.id).length }))
+      .filter(row => row.n > 0)
+      .sort((a, b) => b.n - a.n);
+    const typeMax = Math.max(1, ...typeRows.map(row => row.n));
+    $('#overview-stats').innerHTML = [
+      { n: active.length, t: '项活动', s: '当前收录' },
+      { n: typeRows.length, t: '类活动', s: '类型覆盖' },
+      { n: freeCount, t: '场免费', s: '无需门票' },
+      { n: weekCount, t: '场活动', s: '未来 7 天' }
+    ].map(item => `<div class="overview-stat"><strong>${item.n}</strong><span>${item.t}</span><small>${item.s}</small></div>`).join('');
+    $('#overview-types').innerHTML = typeRows.length ? typeRows.map(row =>
+      `<button class="overview-type" data-overview-cat="${row.id}" title="筛选${esc(row.label)}"><span class="overview-type-name">${icon(row.icon)}${esc(row.label)}</span><span class="overview-type-track"><i style="width:${Math.round(row.n / typeMax * 100)}%"></i></span><b>${row.n}</b></button>`
+    ).join('') : '<p class="overview-heat-note">暂时没有可统计的活动类型。</p>';
+    const heatCounts = Array.from({ length: 30 }, (_, index) => {
+      const day = dayAdd(todayDay, index);
+      const outside = day > to;
+      return { day, outside, n: outside ? 0 : active.filter(event => eventInRange(event, day, day)).length };
+    });
+    const peak = Math.max(1, ...heatCounts.map(item => item.n));
+    const heat = heatCounts.map(item => {
+      const ratio = item.n / peak;
+      return { ...item, lvl: item.n === 0 ? 0 : ratio <= 0.35 ? 1 : ratio <= 0.55 ? 2 : ratio <= 0.78 ? 3 : 4 };
+    });
+    $('#overview-heat').innerHTML = heat.map(item =>
+      `<button class="heat-cell heat-${item.lvl}${item.day === todayDay ? ' is-today' : ''}" data-overview-day="${item.day}"${item.outside ? ' disabled' : ''} title="${fullDay(item.day)}：${item.outside ? '超出当前窗口' : item.n + ' 项活动'}" aria-label="${fullDay(item.day)}，${item.outside ? '超出当前窗口' : item.n + ' 项活动'}"></button>`
+    ).join('');
+    const busiest = heat.filter(item => !item.outside && item.n > 0).sort((a, b) => b.n - a.n)[0];
+    const topType = typeRows[0];
+    let insight = '';
+    if (topType) insight += `目前收录的活动里，<b>${esc(topType.label)}</b>最多，共 <b>${topType.n}</b> 项`;
+    if (busiest) insight += `${insight ? '；' : ''}近 30 天里 <b>${shortDay(busiest.day)}</b>最热闹，当天有 <b>${busiest.n}</b> 项活动`;
+    $('#overview-insight').innerHTML = insight ? insight + '。' : '数据还在整理中，稍后再来看看。';
+  }
   function renderCategories() {
     const list = state.page==='favorites' ? allEvents().filter(event=>favorites[event.id]) : state.events;
     $('#category-tabs').innerHTML = CATEGORIES.map(cat => `<button class="category-tab ${cat.id===state.category?'selected':''}" data-category="${cat.id}" aria-pressed="${cat.id===state.category}">${icon(cat.icon)}<span>${cat.label}</span><span class="category-count">${cat.id==='all'?list.length:list.filter(event=>event.category===cat.id).length}</span></button>`).join('');
@@ -505,7 +554,7 @@
     $('#favorite-count').textContent=favoriteCount();
     $$('[data-page]').forEach(button=>{button.classList.toggle('active',button.dataset.page===state.page);if(button.dataset.page===state.page)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');});
     $$('#date-filters [data-range]').forEach(button=>{button.classList.toggle('selected',button.dataset.range===state.range);button.setAttribute('aria-pressed',String(button.dataset.range===state.range));});
-    renderCategories();renderCalendar();renderPreferences();renderPlanner();renderStatus();
+    renderOverview();renderCategories();renderCalendar();renderPreferences();renderPlanner();renderStatus();
     const list=filteredEvents();
     $('#result-count').textContent=`${list.length} 项`;
     const titles={discover:'发现活动',calendar:state.day?`${shortDay(state.day)}的活动`:'活动日历',planner:'活动前后去哪儿逛',recommend:state.interests.length?'按兴趣推荐的活动':'活动推荐',favorites:'收藏的活动'};
@@ -560,8 +609,14 @@
   }
   async function loadAttractions() {
     if(location.protocol==='file:'&&window.__RADAR_SNAPSHOT__){const S=window.__RADAR_SNAPSHOT__;state.attractions=Array.isArray(S.attractions)?S.attractions:[];state.attractionSource=S.attractionSource||null;state.attractionError=state.attractions.length?'':'预览文件没有附带景点资料。';render();return;}
-    try{const response=await fetch('./data/attractions.json',{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!response.ok)throw new Error('景点资料暂时不可用');const payload=await response.json();state.attractions=Array.isArray(payload.attractions)?payload.attractions:[];state.attractionSource=payload.source||null;state.attractionError='';}
-    catch(error){state.attractionError=error.message||'请稍后重试。';}
+    const paths=['./data/attractions.json','./attractions.json'];
+    let payload=null,lastError=null;
+    for(const path of paths){
+      try{const response=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(15000)});if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();if(Array.isArray(data.attractions)){payload=data;break;}throw new Error('景点资料格式不正确');}
+      catch(error){lastError=error;}
+    }
+    if(payload){state.attractions=payload.attractions;state.attractionSource=payload.source||null;state.attractionError='';}
+    else{state.attractions=[];state.attractionError='景点资料暂时不可用'+(lastError&&lastError.message?'（'+lastError.message+'）':'');}
     render();
   }
   function pollRefresh(attempt=0) {
@@ -581,6 +636,8 @@
     const open=event.target.closest('[data-open]');if(open){detail(open.dataset.open);return;}
     const attraction=event.target.closest('[data-attraction]');if(attraction){attractionDetail(attraction.dataset.attraction);return;}
     const cat=event.target.closest('[data-category]');if(cat){state.category=cat.dataset.category;state.limit=12;render();return;}
+    const overviewCat=event.target.closest('[data-overview-cat]');if(overviewCat){state.category=overviewCat.dataset.overviewCat;state.limit=12;render();$('#events-grid').scrollIntoView({behavior:'smooth',block:'start'});return;}
+    const overviewDay=event.target.closest('[data-overview-day]');if(overviewDay){setPage('calendar');state.day=overviewDay.dataset.overviewDay;state.month=state.day.slice(0,7);render();return;}
     const range=event.target.closest('[data-range]');if(range){state.range=range.dataset.range;state.limit=12;render();return;}
     const personaBtn=event.target.closest('[data-persona]');if(personaBtn){applyPersona(personaBtn.dataset.persona);return;}
     const interest=event.target.closest('[data-interest]');if(interest){state.persona='';state.interests=state.interests.includes(interest.dataset.interest)?state.interests.filter(id=>id!==interest.dataset.interest):[...state.interests,interest.dataset.interest];state.limit=12;savePrefs();render();return;}
