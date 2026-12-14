@@ -1,0 +1,477 @@
+{
+  "source": {
+    "name": "厦门核心景点数据表",
+    "asOf": "2026-12-09",
+    "note": "开放时间、门票、预约要求为参考值，请在出发前核对官方渠道。",
+    "records": 26,
+    "fields": [
+      "id",
+      "name",
+      "district",
+      "category",
+      "visitHours",
+      "openingHours",
+      "ticket",
+      "interests",
+      "reservation",
+      "booking",
+      "verification",
+      "notes"
+    ]
+  },
+  "attractions": [
+    {
+      "id": "attr-1",
+      "name": "厦门大学（思明校区）",
+      "district": "思明",
+      "category": "历史人文/校园",
+      "visitHours": 1.5,
+      "openingHours": "以预约时段为准（约8:00-17:30）",
+      "ticket": "免费",
+      "interests": [
+        "人文",
+        "摄影",
+        "校园"
+      ],
+      "reservation": "需预约",
+      "booking": "厦门大学访客预约系统公众号",
+      "verification": "较可靠",
+      "notes": "需提前约3天预约，名额有限，带身份证入校"
+    },
+    {
+      "id": "attr-2",
+      "name": "南普陀寺",
+      "district": "思明",
+      "category": "宗教/历史人文",
+      "visitHours": 1.0,
+      "openingHours": "8:00-17:30（参考）",
+      "ticket": "免费",
+      "interests": [
+        "人文",
+        "宗教",
+        "素食"
+      ],
+      "reservation": "需预约",
+      "booking": "厦门南普陀寺公众号",
+      "verification": "较可靠",
+      "notes": "免费但需实名预约，登五老峰需另行预约"
+    },
+    {
+      "id": "attr-3",
+      "name": "厦门园林植物园",
+      "district": "思明",
+      "category": "自然风光",
+      "visitHours": 2.5,
+      "openingHours": "6:30-17:30（参考）",
+      "ticket": "30元",
+      "interests": [
+        "自然",
+        "摄影",
+        "亲子"
+      ],
+      "reservation": "需预约",
+      "booking": "厦门园林植物园公众号",
+      "verification": "较可靠",
+      "notes": "雨林区定时喷雾，适合拍照，建议错峰"
+    },
+    {
+      "id": "attr-4",
+      "name": "沙坡尾",
+      "district": "思明",
+      "category": "街区市井",
+      "visitHours": 1.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "文艺",
+        "美食",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "老渔港改造，咖啡馆和文创店集中"
+    },
+    {
+      "id": "attr-5",
+      "name": "八市（第八市场）",
+      "district": "思明",
+      "category": "街区市井",
+      "visitHours": 1.0,
+      "openingHours": "早市为主，约6:00-13:00",
+      "ticket": "免费",
+      "interests": [
+        "美食",
+        "市井"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "海鲜和小吃集中，上午最热闹"
+    },
+    {
+      "id": "attr-6",
+      "name": "中山路步行街",
+      "district": "思明",
+      "category": "街区市井",
+      "visitHours": 1.5,
+      "openingHours": "全天，店铺约10:00-22:00",
+      "ticket": "免费",
+      "interests": [
+        "美食",
+        "购物",
+        "夜景"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "骑楼老街，晚上灯光更好看"
+    },
+    {
+      "id": "attr-7",
+      "name": "环岛路",
+      "district": "思明",
+      "category": "海滨",
+      "visitHours": 1.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "海景",
+        "骑行",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "可租自行车，日出日落时段最佳"
+    },
+    {
+      "id": "attr-8",
+      "name": "曾厝垵",
+      "district": "思明",
+      "category": "街区市井",
+      "visitHours": 1.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "美食",
+        "文创",
+        "民宿"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "小吃和民宿集中，节假日较拥挤"
+    },
+    {
+      "id": "attr-9",
+      "name": "胡里山炮台",
+      "district": "思明",
+      "category": "历史人文",
+      "visitHours": 1.5,
+      "openingHours": "8:00-18:00（夏季延至19:00）",
+      "ticket": "25元",
+      "interests": [
+        "历史",
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场或线上购票",
+      "verification": "较可靠",
+      "notes": "每天10:00、14:00有火炮演示"
+    },
+    {
+      "id": "attr-10",
+      "name": "白城沙滩",
+      "district": "思明",
+      "category": "海滨",
+      "visitHours": 1.0,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "海景",
+        "散步"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "紧邻厦大，适合看海发呆"
+    },
+    {
+      "id": "attr-11",
+      "name": "华侨博物院",
+      "district": "思明",
+      "category": "艺术展馆",
+      "visitHours": 1.5,
+      "openingHours": "周二至周日9:00-18:00，周一闭馆",
+      "ticket": "免费",
+      "interests": [
+        "历史",
+        "华侨文化"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "17:30停止入馆，周一闭馆"
+    },
+    {
+      "id": "attr-12",
+      "name": "厦门市博物馆",
+      "district": "思明",
+      "category": "艺术展馆",
+      "visitHours": 1.5,
+      "openingHours": "周二至周五9:00-17:30，周末至20:00，周一闭馆",
+      "ticket": "免费",
+      "interests": [
+        "历史",
+        "民俗"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "有闽台民俗和石雕展"
+    },
+    {
+      "id": "attr-13",
+      "name": "厦门科技馆",
+      "district": "思明",
+      "category": "艺术展馆/亲子",
+      "visitHours": 2.0,
+      "openingHours": "9:00-17:00，周一闭馆",
+      "ticket": "主展厅40元，通票60元",
+      "interests": [
+        "亲子",
+        "科技"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场或线上购票",
+      "verification": "较可靠",
+      "notes": "16:00停止入场，周一闭馆"
+    },
+    {
+      "id": "attr-14",
+      "name": "铁路文化公园",
+      "district": "思明",
+      "category": "公园绿地",
+      "visitHours": 1.0,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "散步",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "老铁路改造的带状公园"
+    },
+    {
+      "id": "attr-15",
+      "name": "猫街（顶澳仔）",
+      "district": "思明",
+      "category": "街区市井",
+      "visitHours": 0.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "文创",
+        "拍照"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "猫咪主题涂鸦街，紧邻厦大"
+    },
+    {
+      "id": "attr-16",
+      "name": "海湾公园",
+      "district": "思明",
+      "category": "公园绿地",
+      "visitHours": 1.0,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "海景",
+        "日落",
+        "散步"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "看日落的好位置"
+    },
+    {
+      "id": "attr-17",
+      "name": "鼓浪屿",
+      "district": "鼓浪屿",
+      "category": "历史人文/海岛",
+      "visitHours": 4.0,
+      "openingHours": "全天（船班约7:00-17:30）",
+      "ticket": "船票35元（往返）",
+      "interests": [
+        "人文",
+        "建筑",
+        "摄影"
+      ],
+      "reservation": "需预约",
+      "booking": "厦门轮渡有限公司公众号",
+      "verification": "较可靠",
+      "notes": "游客从东渡邮轮中心或嵩屿码头上岛，岛上小景点另收费"
+    },
+    {
+      "id": "attr-18",
+      "name": "五缘湾湿地公园",
+      "district": "湖里",
+      "category": "自然风光",
+      "visitHours": 1.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "自然",
+        "亲子",
+        "散步"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "天鹅湖可看黑天鹅，适合慢慢走"
+    },
+    {
+      "id": "attr-19",
+      "name": "惠和石文化园",
+      "district": "湖里",
+      "category": "艺术展馆",
+      "visitHours": 1.5,
+      "openingHours": "8:30-17:30（参考）",
+      "ticket": "60-70元",
+      "interests": [
+        "文化",
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场或线上",
+      "verification": "较可靠",
+      "notes": "石雕文化主题，门票以景区公告为准"
+    },
+    {
+      "id": "attr-20",
+      "name": "忠仑公园",
+      "district": "湖里",
+      "category": "公园绿地",
+      "visitHours": 1.0,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "散步",
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "花海和儿童游乐区"
+    },
+    {
+      "id": "attr-21",
+      "name": "桥梁博物馆",
+      "district": "湖里",
+      "category": "艺术展馆",
+      "visitHours": 1.0,
+      "openingHours": "周二至周日9:00-11:30、13:30-16:00",
+      "ticket": "免费",
+      "interests": [
+        "工程",
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "位于海沧大桥东岸锚碇内，周一闭馆"
+    },
+    {
+      "id": "attr-22",
+      "name": "集美学村",
+      "district": "集美",
+      "category": "历史人文",
+      "visitHours": 1.5,
+      "openingHours": "全天（以开放区域为准）",
+      "ticket": "免费",
+      "interests": [
+        "人文",
+        "建筑",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "嘉庚建筑群，龙舟池一带适合散步"
+    },
+    {
+      "id": "attr-23",
+      "name": "嘉庚公园（陈嘉庚纪念胜地）",
+      "district": "集美",
+      "category": "历史人文",
+      "visitHours": 1.5,
+      "openingHours": "8:00-24:00",
+      "ticket": "免费",
+      "interests": [
+        "人文",
+        "历史"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "含鳌园、陈嘉庚纪念馆"
+    },
+    {
+      "id": "attr-24",
+      "name": "厦门园林博览苑（园博苑）",
+      "district": "集美",
+      "category": "公园绿地/园林",
+      "visitHours": 3.0,
+      "openingHours": "6:00-24:00",
+      "ticket": "免费开放，内有收费游玩项目",
+      "interests": [
+        "园林",
+        "亲子",
+        "摄影"
+      ],
+      "reservation": "需预约",
+      "booking": "厦门园博苑公众号",
+      "verification": "较可靠",
+      "notes": "面积大，建议预留半天；园内儿童公园需预约"
+    },
+    {
+      "id": "attr-25",
+      "name": "集美人文馆（集美塔）",
+      "district": "集美",
+      "category": "艺术展馆",
+      "visitHours": 1.5,
+      "openingHours": "周二至周日9:00-17:30，周一闭馆",
+      "ticket": "免费",
+      "interests": [
+        "人文",
+        "历史"
+      ],
+      "reservation": "需预约",
+      "booking": "集美旅游公众号",
+      "verification": "较可靠",
+      "notes": "17:00停止入馆，需提前预约名额"
+    },
+    {
+      "id": "attr-26",
+      "name": "厦门儿童公园",
+      "district": "海沧",
+      "category": "公园绿地/亲子",
+      "visitHours": 2.0,
+      "openingHours": "8:00-21:00",
+      "ticket": "免费（部分项目收费）",
+      "interests": [
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "无动力游乐设施多，适合带娃"
+    }
+  ]
+}
