@@ -248,3 +248,162 @@ body{color:var(--ink)}
 .route-actions .route-download,.route-actions .route-copy{margin-top:0;flex:1 1 0;justify-content:center;min-width:0}
 .route-copy{font-size:14px;min-height:42px;padding:10px 15px}
 @media(max-width:540px){.route-stop{grid-template-columns:44px 20px minmax(0,1fr);column-gap:6px}.route-stop-time strong{font-size:13px}.route-stop-time span{font-size:11px}.route-stop:first-child .route-stop-rail::before{top:21px}.route-stop:last-child .route-stop-rail::before{bottom:calc(100% - 21px)}.route-stop-dot{width:20px;height:20px;font-size:11px;margin-top:11px}.route-timeline .route-place{flex-direction:column;align-items:stretch;padding:9px 10px;gap:6px}.route-timeline .route-place-copy strong{font-size:14px}.route-timeline .route-place-copy small{font-size:11px}.route-timeline .route-place-price{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:3px 9px;text-align:left;min-width:0;font-size:12px}.route-timeline .route-place-price small{margin-top:0;font-size:11px}.route-actions{gap:7px}.route-actions .route-download,.route-actions .route-copy{flex:1 1 100%;font-size:13px}}
+
+/* ============================================================
+   视觉增强（12-15）：字体更清晰 + 厦门滨海动态背景
+   纯样式增量覆盖，不改 HTML 结构和 JS 逻辑
+   ============================================================ */
+:root{font-synthesis:weight;-webkit-font-smoothing:antialiased}
+
+/* 字体：允许加粗、正文放大、颜色加深 */
+.hero-copy>p{font-weight:600;color:#45563f}
+.eyebrow,.hero-bottom,.hero-label{font-weight:700;color:#43563f}
+.overview-intro h2{font-weight:800}
+.overview-intro p{font-size:14px;font-weight:600;color:#45563f;line-height:1.7}
+.overview-stat strong{font-weight:800}
+.overview-stat span{font-size:13px;font-weight:700;color:#3e533c}
+.overview-stat small{font-size:12px;font-weight:600;color:#586753}
+.overview-card-head strong{font-size:15px;font-weight:800}
+.overview-card-head span{font-size:13px;font-weight:600;color:#586753}
+.overview-type{font-weight:600}
+.overview-type-name{font-weight:700;color:#3b4f3b}
+.overview-type-name .icon{stroke-width:2}
+.overview-type b{font-weight:800;color:#2f4734}
+.overview-heat-note{font-size:13px;font-weight:600;color:#45563f}
+.overview-insight{font-weight:700;color:#3e533c}
+.section-kicker{font-weight:800;color:#57684f}
+.card-body h3{font-weight:700}
+.card-meta{font-weight:600;color:#53614c}
+.result-count,.updated-label{font-weight:700;color:#45563f}
+.nav-item,.category-tab{font-weight:700}
+.category-tab.selected{font-weight:800}
+
+/* 滨海背景：淡海蓝雾 + 米白纸过渡 */
+body{
+  background:
+    url("<svg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'><g fill='none' stroke='%2387a892' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M20 60c11-10 22-10 33 0s22 10 33 0'/><path d='M300 120c11-10 22-10 33 0s22 10 33 0'/><path d='M360 38l3.5 9 9 3.5-9 3.5-3.5 9-3.5-9-9-3.5 9-3.5z'/><path d='M90 300l3 7 7 3-7 3-3 7-3-7-7-3 7-3z'/><circle cx='210' cy='28' r='8'/><circle cx='38' cy='205' r='6'/><path d='M382 300c0-12-20-12-20 0s20 12 20 0-16-9-14 2'/><path d='M150 200l28-13-2 11 15 2-28 13 2-11z'/><circle cx='120' cy='130' r='11'/><path d='M120 107v-7M120 160v-7M97 130h-7M150 130h-7M104 114l-5-5M142 152l-5-5M136 114l5-5M98 152l5-5'/><path d='M250 360c-4-7-15-5-15 4 0 6 9 11 15 16 6-5 15-10 15-16 0-9-11-11-15-4z'/><circle cx='60' cy='380' r='2'/><circle cx='200' cy='250' r='2'/><circle cx='340' cy='220' r='2'/><circle cx='265' cy='90' r='2'/></g></svg>") 0 0 / 420px 420px repeat,
+    radial-gradient(1100px 560px at 50% -10%,rgba(112,180,196,.22),transparent 62%),
+    radial-gradient(760px 420px at 100% 26%,rgba(146,198,178,.14),transparent 62%),
+    var(--paper);
+  background-attachment:scroll,fixed,fixed,fixed
+}
+
+/* 动态海浪：把静态椭圆换成滚动波浪 */
+.art-wave{width:200%;height:86px;left:0;bottom:-14px;border-radius:0;background-repeat:repeat-x;background-size:1200px 86px;transform:none}
+.wave-one{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0 46C200 86 400 6 600 46s400 40 600 0v74H0Z' fill='%23b9d8d4'/%3E%3C/svg%3E");animation:waveSlide 16s linear infinite;opacity:.9}
+.wave-two{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0 60C200 20 400 100 600 60s400-40 600 0v60H0Z' fill='%239fc5c6'/%3E%3C/svg%3E");animation:waveSlide 11s linear infinite reverse;bottom:-30px;opacity:.55}
+@keyframes waveSlide{from{background-position:0 0}to{background-position:1200px 0}}
+
+/* 太阳光晕脉冲 + 气泡上浮 */
+.art-sun{animation:sunPulse 6s ease-in-out infinite}
+@keyframes sunPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(243,202,133,.38)}50%{transform:scale(1.06);box-shadow:0 0 0 15px rgba(243,202,133,0)}}
+.hero-art::after{content:"";position:absolute;left:34%;bottom:70px;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.8);box-shadow:46px 18px 0 -2px rgba(255,255,255,.65),96px -14px 0 -1px rgba(255,255,255,.55),140px 26px 0 -3px rgba(255,255,255,.6);animation:bubbleUp 9s ease-in infinite;pointer-events:none;z-index:2}
+@keyframes bubbleUp{0%{transform:translateY(50px);opacity:0}25%{opacity:.85}100%{transform:translateY(-150px);opacity:0}}
+
+/* 移动端：波浪收敛，字号别过大 */
+@media(max-width:540px){
+  .art-wave{height:56px;bottom:-8px}
+  .wave-two{bottom:-18px}
+  .hero-art::after{display:none}
+  .overview-intro p{font-size:13px}
+  .overview-stat span{font-size:12px}
+  .overview-stat small{font-size:11px}
+  .overview-card-head strong{font-size:14px}
+  .overview-card-head span,.overview-heat-note{font-size:12px}
+}
+
+
+/* ============================================================
+   艺术字标题：字幕式白字描边 + 柔光（浅底深底都清晰）
+   只作用于标题与数字，正文保持清晰不改动
+   ============================================================ */
+#hero-title,.hero h1{
+  color:#fffdf6;
+  font-weight:900;
+  letter-spacing:3px;
+  text-shadow:
+    -2px -2px 0 #14474e,2px -2px 0 #14474e,
+    -2px 2px 0 #14474e,2px 2px 0 #14474e,
+    -3px 0 0 #14474e,3px 0 0 #14474e,
+    0 -3px 0 #14474e,0 3px 0 #14474e,
+    0 6px 0 #0d3a40,
+    0 10px 20px rgba(9,66,74,.42),
+    0 0 30px rgba(255,224,166,.6);
+}
+.hero-accent{color:#fff1cf}
+.hero-accent>svg{stroke:#ffd18a;filter:drop-shadow(0 1px 3px rgba(120,70,20,.35))}
+
+/* 区块标题：深色字 + 白色高光 + 淡青发光 */
+.overview-intro h2,.results-heading h2,.page-heading h1{
+  color:#15484a;
+  font-weight:900;
+  text-shadow:0 1px 0 #fff,0 2px 0 rgba(255,255,255,.7),0 0 14px rgba(96,178,165,.35);
+}
+/* 概览大数字：加粗 + 柔光 */
+.overview-stat strong{
+  font-weight:900;
+  text-shadow:0 2px 0 rgba(20,71,78,.12),0 0 16px rgba(80,170,160,.4);
+}
+/* 小屏描边收细，避免糊字 */
+@media(max-width:700px){
+  #hero-title,.hero h1{
+    letter-spacing:2px;
+    text-shadow:
+      -1.5px -1.5px 0 #14474e,1.5px -1.5px 0 #14474e,
+      -1.5px 1.5px 0 #14474e,1.5px 1.5px 0 #14474e,
+      -2px 0 0 #14474e,2px 0 0 #14474e,
+      0 -2px 0 #14474e,0 2px 0 #14474e,
+      0 4px 12px rgba(9,66,74,.4),
+      0 0 22px rgba(255,224,166,.5);
+  }
+}
+
+
+/* ============================================================
+   全局小字增强：分类/筛选/搜索/数字 统一加粗加深、微放大
+   保留选中态层次（选中更深更粗），正文不在此列
+   ============================================================ */
+.category-tab{font-size:13px;font-weight:600;color:#5a6552}
+.category-tab .icon{width:20px;height:20px}
+.category-tab.selected{font-weight:800;color:#2e5638}
+.category-tab .category-count{font-size:12px;font-weight:700;color:#7f9072}
+.category-tab.selected .category-count{color:#4e7146;font-weight:800}
+.filter-chip{font-size:12px;font-weight:600;color:#606b55}
+.filter-chip.selected{font-weight:800;color:#46502f}
+.select-filters select,select{font-size:12px;font-weight:600;color:#55604f}
+.search-box input{font-size:14px;font-weight:600;color:#3c4a36}
+.search-box input::placeholder{color:#828d78}
+.search-box button{font-size:13px;font-weight:700}
+.result-count{font-size:12px;font-weight:700;color:#5f6b52}
+.nav-count{font-size:11px;font-weight:700}
+.section-kicker{font-size:10px;font-weight:700}
+.eyebrow{font-weight:700}
+
+
+/* ============================================================
+   全站字体清晰化：正文/说明类小字统一放大、加粗、加深
+   （海报封面装饰字 poster-*/tiny-ticket 保持原样，避免撑破封面）
+   ============================================================ */
+.card-meta,.card-reason,.card-tag,.card-expired,.card-price small,.card-price.unknown,
+.detail-summary,.detail-fact,.detail-fact small,.detail-source,.source-row p,.source-row small,.source-legend,
+.planner-step-heading p,.planner-result-heading p,.planner-side-note>p,.planner-method p,.planner-method-note,
+.route-place-copy small,.route-place-copy strong,.route-reasons span,.suggestion-reasons span,.suggestion-card>p,
+.attraction-meta,.attraction-tags span,.attraction-open,.attraction-region,.attraction-number,.attraction-category,
+.attraction-fact>span,.attraction-fact>strong,.attraction-source-note,.attraction-card-more,
+.calendar-note,.calendar-note button,.calendar-day small,.weekday-row,.bottom-note p,.bottom-note strong,
+.empty-state p,.preference-note,.planner-error,.hero-copy>p,.page-heading p,.site-footer .text-button{
+  font-size:12px;
+  font-weight:600;
+  color:#5b6b54;
+  line-height:1.75;
+}
+.card-body h3,.suggestion-card h3,.attraction-name,.route-option-heading h3,.planner-step-heading h2{
+  font-size:16px;font-weight:800;color:#2c4436;line-height:1.45;
+}
+.overview-intro p,.persona-desc,.detail-date-note,.route-clock,.available-slot{
+  font-size:13px;font-weight:600;color:#5b6b54;line-height:1.75;
+}
+.site-footer,.bottom-note p,.preference-panel>p{font-size:12px;color:#67745d;font-weight:600;line-height:1.7}
+
+/* 涂鸦背景：手机端缩小图案，保持清爽 */
+@media(max-width:540px){body{background-size:300px 300px,auto,auto,auto}}
