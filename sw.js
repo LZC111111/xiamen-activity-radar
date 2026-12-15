@@ -1,6 +1,6 @@
-const CACHE = 'xiamen-radar-shell-v4';
+const CACHE = 'xiamen-radar-shell-v5';
 const SCOPE = self.registration.scope;
-const SHELL = ['', 'styles.css', 'app.js', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest', 'fonts/ZCOOLKuaiLe-Regular.ttf'].map(function (p) { return SCOPE + p; });
+const SHELL = ['', 'styles.css', 'app.js', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest', 'ZCOOLKuaiLe-Regular.ttf'].map(function (p) { return SCOPE + p; });
 
 self.addEventListener('install', function (event) {
   event.waitUntil(

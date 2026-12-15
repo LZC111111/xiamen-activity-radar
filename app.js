@@ -28,7 +28,10 @@
   const storedFavorites = readStorage('radar:favorites:v1', {});
   const favorites = storedFavorites && typeof storedFavorites === 'object' && !Array.isArray(storedFavorites) ? storedFavorites : {};
   const savedPrefs = readStorage('radar:preferences:v1', {});
-  const state = { events: [], meta: {}, attractions: [], attractionSource: null, attractionError: '', plannerResult: null, planner: { purpose: 'concert', title: '', date: '', area: '', venue: '', startTime: '', endTime: '', freeStart: '09:00', freeEnd: '16:00', budget: 'any', pace: 'easy', transferMinutes: 45, interests: [] }, attractionSearch: '', attractionArea: 'all', attractionInterest: 'all', attractionLimit: 8, persona: savedPrefs?.persona || '', page: 'discover', category: 'all', range: 'all', district: 'all', price: 'all', search: '', sort: 'date', limit: 12, day: null, month: '', loading: true, error: '', refreshing: false, interests: Array.isArray(savedPrefs?.interests) ? savedPrefs.interests.filter(id => CATEGORIES.some(c => c.id === id && id !== 'all')) : [], budget: ['any','0','100','200','500'].includes(savedPrefs?.budget) ? savedPrefs.budget : 'any' };
+  const savedFilters = readStorage('radar:filters:v1', {});
+  const FILTER_CHOICES = { range: ['all','weekend','week','month'], district: ['all','思明区','湖里区','集美区','海沧区','同安区','翔安区'], price: ['all','0','100','200','500'], sort: ['date','price','new'] };
+  const pickFilter = (key, fallback) => FILTER_CHOICES[key].includes(savedFilters?.[key]) ? savedFilters[key] : fallback;
+  const state = { events: [], meta: {}, attractions: [], attractionSource: null, attractionError: '', plannerResult: null, planner: { purpose: 'concert', title: '', date: '', area: '', venue: '', startTime: '', endTime: '', freeStart: '09:00', freeEnd: '16:00', budget: 'any', pace: 'easy', transferMinutes: 45, interests: [] }, attractionSearch: '', attractionArea: 'all', attractionInterest: 'all', attractionLimit: 8, persona: savedPrefs?.persona || '', page: 'discover', category: CATEGORIES.some(c => c.id === savedFilters?.category && c.id !== 'all') ? savedFilters.category : 'all', range: pickFilter('range','all'), district: pickFilter('district','all'), price: pickFilter('price','all'), search: '', sort: pickFilter('sort','date'), limit: 12, day: null, month: '', loading: true, error: '', refreshing: false, interests: Array.isArray(savedPrefs?.interests) ? savedPrefs.interests.filter(id => CATEGORIES.some(c => c.id === id && id !== 'all')) : [], budget: ['any','0','100','200','500'].includes(savedPrefs?.budget) ? savedPrefs.budget : 'any' };
   let lastFocus = null, toastTimer, refreshTimer, searchTimer, installPrompt, requestNumber = 0, plannerEventsKey = '';
   const localDay = value => {
     const date = new Date(value || Date.now());
@@ -188,6 +191,7 @@
   const toast = message => { clearTimeout(toastTimer); $('#toast').textContent = message; $('#toast').classList.add('visible'); toastTimer = setTimeout(() => $('#toast').classList.remove('visible'), 3200); };
   const store = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { toast('当前浏览器无法保存，关闭页面后记录可能丢失'); return false; } };
   const savePrefs = () => store('radar:preferences:v1', { interests: state.interests, budget: state.budget, persona: state.persona });
+  const saveFilters = () => store('radar:filters:v1', { category: state.category, range: state.range, district: state.district, price: state.price, sort: state.sort });
   const allEvents = () => { const byId = new Map(Object.values(favorites).filter(validEvent).map(event => [event.id, event])); state.events.forEach(event => byId.set(event.id,event)); return [...byId.values()]; };
   const findEvent = id => state.events.find(event => event.id === id) || (validEvent(favorites[id]) ? favorites[id] : null);
   const refreshFavoriteSnapshots = () => { let changed = false; state.events.forEach(event => { if (favorites[event.id]) { favorites[event.id] = event; changed = true; } }); if (changed) store('radar:favorites:v1', favorites); };
@@ -480,8 +484,8 @@
   }
   function attractionLine(item,schedule,order) {
     const itemPrice=attractionTicket(item),price=itemPrice===null?'门票待确认':itemPrice===0?item.ticket:`门票约 ¥${itemPrice}${item.ticket.includes('-')||item.ticket.includes('～')?'起':''}`;
-    const timeTextLabel=`建议 ${timeText(schedule.start)}–${timeText(schedule.end)}${schedule.openingConfirmed?'':' · 开放时间及预约需核对'}`;
-    return `<button class="route-place" data-attraction="${esc(item.id)}"><span class="route-place-number">${order+1}</span><span class="route-place-copy"><strong>${esc(item.name)}</strong><small>${esc(timeTextLabel)} · 游览约 ${esc(item.visitHours)} 小时</small><small>${esc(cleanDistrict(item.district))} · ${esc(item.category)} · 开放：${esc(item.openingHours)}</small></span><span class="route-place-price">${esc(price)}<small>${esc(item.reservation||'预约情况待确认')}</small></span><span class="route-place-arrow">→</span></button>`;
+    const startText=timeText(schedule.start),endText=timeText(schedule.end);
+    return `<li class="route-stop"><div class="route-stop-time"><strong>${esc(startText)}</strong><span>${esc(endText)}</span></div><div class="route-stop-rail" aria-hidden="true"><span class="route-stop-dot">${order+1}</span></div><button class="route-place" data-attraction="${esc(item.id)}"><span class="route-place-copy"><strong>${esc(item.name)}</strong><small>${esc(cleanDistrict(item.district))} · ${esc(item.category)} · 游览约 ${esc(item.visitHours)} 小时${schedule.openingConfirmed?'':' · 开放时间及预约需核对'}</small><small>开放：${esc(item.openingHours)}</small></span><span class="route-place-price">${esc(price)}<small>${esc(item.reservation||'预约情况待确认')}</small></span></button></li>`;
   }
   function renderPlannerResults() {
     const section=$('#planner-results');
@@ -495,7 +499,7 @@
       const prices=route.places.map(attractionTicket),known=prices.every(price=>price!==null);
       const totalFare=known?prices.reduce((sum,price)=>sum+price,0):null;
       const fare=totalFare===0?'基础门票免费':totalFare===null?'部分门票待确认':`基础门票约 ¥${totalFare} 起`;
-      return `<article class="route-option"><div class="route-option-heading"><div><span class="route-option-label">路线 ${index+1}</span><h3>${esc(route.label)}</h3><p>${esc(route.description)}</p></div><span class="route-clock">约 ${esc(route.hours.toFixed(1))} 小时</span></div><div class="route-summary"><span>${esc(fare)}</span><span>交通与休息预留 ${esc(route.reserveMinutes)} 分钟</span></div><div class="route-places">${route.places.map((place,placeIndex)=>attractionLine(place,route.schedule[placeIndex],placeIndex)).join('')}</div><div class="route-reasons">${[...new Set(route.places.flatMap(place=>place.reasons).slice(0,5))].map(reason=>`<span>${esc(reason)}</span>`).join('')}</div><button class="secondary-button route-download" data-download-route="${index}">${icon('calendar')}保存这份行程</button></article>`;
+      return `<article class="route-option"><div class="route-option-heading"><div><span class="route-option-label">路线 ${index+1}</span><h3>${esc(route.label)}</h3><p>${esc(route.description)}</p></div><span class="route-clock">约 ${esc(route.hours.toFixed(1))} 小时</span></div><div class="route-summary"><span>${esc(fare)}</span><span>交通与休息预留 ${esc(route.reserveMinutes)} 分钟</span></div><div class="route-places"><ol class="route-timeline">${route.places.map((place,placeIndex)=>attractionLine(place,route.schedule[placeIndex],placeIndex)).join('')}</ol></div><div class="route-reasons">${[...new Set(route.places.flatMap(place=>place.reasons).slice(0,5))].map(reason=>`<span>${esc(reason)}</span>`).join('')}</div><div class="route-actions"><button class="secondary-button route-download" data-download-route="${index}">${icon('calendar')}保存这份行程</button><button class="secondary-button route-copy" data-copy-route="${index}">复制行程文字</button></div></article>`;
     }).join('');
     const candidateCards=result.candidates.map(item=>`<article class="suggestion-card"><div class="suggestion-card-head"><span>${esc(cleanDistrict(item.district))}</span><span>游览约 ${esc(item.visitHours)} 小时</span></div><h3>${esc(item.name)}</h3><p>${esc(item.category)} · ${esc(item.ticket)}</p><div class="suggestion-reasons">${item.reasons.slice(0,3).map(reason=>`<span>${esc(reason)}</span>`).join('')}</div><button class="text-button" data-attraction="${esc(item.id)}">开放时间和预约情况</button></article>`).join('');
     section.innerHTML=`<div class="planner-result-heading"><div class="section-kicker">行程建议</div><h2>按你填的时间，推荐这几处</h2><p><strong>${esc(activity.title||PURPOSES[activity.purpose]?.label||'活动')}</strong> · ${esc(fullDay(activity.date))} · ${esc(eventTime)}${activity.venue?` · ${esc(activity.venue)}`:''}</p><div class="available-slot">${esc(window.slot.label)} · ${esc(timeText(window.slot.start))}–${esc(timeText(window.slot.end))} · 共约 ${esc(window.hours.toFixed(1))} 小时${window.alternates?' · 按较长的一段空档安排':''}</div></div><div class="route-options">${routeCards}</div><div class="planner-result-heading suggestions-heading"><div class="section-kicker">可选景点</div><h2>想换个地方？看看其他备选</h2><p>可以用这些景点替换上面的安排；每处都按你填写的条件筛选。</p></div><div class="suggestion-grid">${candidateCards}</div><details class="planner-method"><summary>这条路线怎么选出来的？</summary><div><p>先排除明确闭馆、时间不够或超过预算的景点，再按来厦目的和兴趣匹配。背包模型会在你留出的时间与门票预算内，选出更符合偏好的景点组合。门票只按表列基础参考价计算，不含餐饮、交通和另收费项目。</p><p>多景点方案目前只从网站预先整理的六个片区中选择。程序会尝试不同的游览顺序，并参考旅行商问题处理多地点先后顺序；开始游览前和景点间各留出你设置的交通、休息时间。同区景点优先，但不代表离场馆近；实际交通用时需要查地图。</p><p>景点表没有坐标和实时交通数据，所以不能算最短路线，也不代表实际导航。部分开放时间只有大致说明，出发前请查地图和景点官方信息。</p></div></details><div class="planner-method-note">${esc(result.source?.note||'景点资料为参考值，出发前请查看官方消息。')}${activity.purpose==='marathon'?' 目前没有马拉松赛道和终点位置，不能判断景点是否在赛道附近。':''}${result.candidates.some(item=>item.fit.island)?' 去鼓浪屿还要留出往返码头和候船时间，船票不包括岛上所有景点门票。':''}</div>`;
@@ -503,27 +507,39 @@
   function renderPlanner() {
     renderPlannerOptions();renderPlannerInterests();renderPlannerResults();renderAttractionLibrary();
   }
-  function saveRoute(index) {
-    const result=state.plannerResult,route=result?.routes?.[index];if(!route)return;
+  function routeText(result,route,index) {
     const {activity,window}=result;
     const prices=route.places.map(attractionTicket);
-    const lines=['厦门活动雷达 · 我的行程',`${fullDay(activity.date)}｜${route.label}`,'',
+    const lines=['厦门活动雷达 · 我的行程',`${fullDay(activity.date)}｜路线 ${index+1}｜${route.label}`,'',
       `参加活动：${activity.title||PURPOSES[activity.purpose]?.label||'未填写'}`,
       `活动时间：${activity.startTime||'待确认'}${activity.endTime?`–${activity.endTime}`:''}`,
       `活动地点：${activity.venue||activity.area||'待确认'}`,
       `游览空档：${timeText(window.slot.start)}–${timeText(window.slot.end)}`,
       `预计用时：约 ${route.hours.toFixed(1)} 小时（含交通、休息预留和开门等待）`,'',
       ...route.places.flatMap((place,i)=>{const slot=route.schedule[i];return [
-        `${i+1}. ${place.name}｜建议 ${timeText(slot.start)}–${timeText(slot.end)}${slot.openingConfirmed?'':'（开放时间或预约时段需核对）'}`,
-        `门票：${place.ticket}；预约：${place.reservation}；渠道：${place.booking}`,
-        `开放时间：${place.openingHours}`,`提醒：${place.notes}`,''];}),
+        `${i+1}. ${timeText(slot.start)}–${timeText(slot.end)} ${place.name}${slot.openingConfirmed?'':'（开放时间或预约时段需核对）'}`,
+        `   门票：${place.ticket}；预约：${place.reservation}；渠道：${place.booking}`,
+        `   开放时间：${place.openingHours}`,`   提醒：${place.notes}`,''];}),
       prices.every(price=>price!==null)?`表列基础门票合计：¥${prices.reduce((sum,price)=>sum+price,0)} 起`:'部分票价待确认',
       `交通与休息共预留 ${route.reserveMinutes} 分钟，实际路程请出发前查地图。`,
       '这是根据整理表生成的参考安排，尚未查询余票、预约名额和实时交通；门票不含餐饮、交通及另收费项目。',
       `景点资料日期：${result.source?.asOf||'以详情为准'}`];
-    const url=URL.createObjectURL(new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/plain;charset=utf-8'}));
+    return lines.join('\r\n');
+  }
+  function saveRoute(index) {
+    const result=state.plannerResult,route=result?.routes?.[index];if(!route)return;
+    const {activity}=result;
+    const url=URL.createObjectURL(new Blob(['\ufeff'+routeText(result,route,index)],{type:'text/plain;charset=utf-8'}));
     const link=document.createElement('a');link.href=url;link.download=`厦门行程_${activity.date}_路线${index+1}.txt`;link.click();
     setTimeout(()=>URL.revokeObjectURL(url),1000);toast('行程已保存，可以发给同行的人');
+  }
+  async function copyRoute(index) {
+    const result=state.plannerResult,route=result?.routes?.[index];if(!route)return;
+    const text=routeText(result,route,index);
+    try { await navigator.clipboard.writeText(text); toast('行程文字已复制，可以直接粘贴发给同行的人'); return; } catch {}
+    const area=document.createElement('textarea');area.value=text;area.setAttribute('readonly','');area.style.position='fixed';area.style.left='-9999px';document.body.appendChild(area);area.select();
+    let ok=false;try{ok=document.execCommand('copy');}catch{}
+    area.remove();toast(ok?'行程文字已复制，可以直接粘贴发给同行的人':'复制没成功，可以先点“保存这份行程”');
   }
   function renderStatus() {
     const meta=state.meta, sources=Array.isArray(meta.sources)?meta.sources:[], failed=sources.filter(source=>source.status==='error'||source.status==='failed'), partial=sources.filter(source=>source.status==='partial');
@@ -569,10 +585,11 @@
     else if(state.page==='favorites'&&!favoriteCount()){$('#empty-title').textContent='你还没有收藏活动';$('#empty-message').textContent='点击活动旁边的爱心，收藏后可以在这里查看。';$('#empty-action').textContent='去看活动';}
     else{$('#empty-title').textContent='没有符合条件的活动';$('#empty-message').textContent=state.page==='recommend'?'再选几种兴趣，或调整预算看看。':'换个日期、区域或活动类型，再试试。';$('#empty-action').textContent='清除筛选';}
   }
-  function resetFilters() {state.category='all';state.range='all';state.district='all';state.price='all';state.search='';state.day=null;state.limit=12;$('#search-input').value='';$('#district-filter').value='all';$('#price-filter').value='all';if(state.page==='recommend'){state.interests=[];state.budget='any';savePrefs();}render();}
-  function setPage(page,writeHash=true) {
+  function resetFilters() {state.category='all';state.range='all';state.district='all';state.price='all';state.search='';state.day=null;state.limit=12;$('#search-input').value='';$('#district-filter').value='all';$('#price-filter').value='all';if(state.page==='recommend'){state.interests=[];state.budget='any';savePrefs();}saveFilters();render();}
+  function setPage(page,writeHash=true,keepFilters=false) {
     if(!['discover','calendar','planner','recommend','favorites'].includes(page))page='discover';
-    const changed=state.page!==page;state.page=page;state.limit=12;state.day=null;state.range='all';state.category='all';state.price='all';state.district='all';state.search='';$('#search-input').value='';$('#price-filter').value='all';$('#district-filter').value='all';
+    const changed=state.page!==page;state.page=page;state.limit=12;state.day=null;state.search='';$('#search-input').value='';
+    if(!keepFilters){state.range='all';state.category='all';state.price='all';state.district='all';$('#price-filter').value='all';$('#district-filter').value='all';saveFilters();}
     if(writeHash&&location.hash!==`#${page}`)history.replaceState(null,'',`#${page}`);
     render();if(changed)window.scrollTo({top:0,behavior:'auto'});
   }
@@ -631,14 +648,15 @@
   }
   document.addEventListener('click',event=>{
     const routeDownload=event.target.closest('[data-download-route]');if(routeDownload){saveRoute(Number(routeDownload.dataset.downloadRoute));return;}
+    const routeCopy=event.target.closest('[data-copy-route]');if(routeCopy){copyRoute(Number(routeCopy.dataset.copyRoute));return;}
     const page=event.target.closest('[data-page]');if(page){setPage(page.dataset.page);return;}
     const save=event.target.closest('[data-save]');if(save){toggleFavorite(save.dataset.save);return;}
     const open=event.target.closest('[data-open]');if(open){detail(open.dataset.open);return;}
     const attraction=event.target.closest('[data-attraction]');if(attraction){attractionDetail(attraction.dataset.attraction);return;}
-    const cat=event.target.closest('[data-category]');if(cat){state.category=cat.dataset.category;state.limit=12;render();return;}
-    const overviewCat=event.target.closest('[data-overview-cat]');if(overviewCat){state.category=overviewCat.dataset.overviewCat;state.limit=12;render();$('#events-grid').scrollIntoView({behavior:'smooth',block:'start'});return;}
+    const cat=event.target.closest('[data-category]');if(cat){state.category=cat.dataset.category;state.limit=12;saveFilters();render();return;}
+    const overviewCat=event.target.closest('[data-overview-cat]');if(overviewCat){state.category=overviewCat.dataset.overviewCat;state.limit=12;saveFilters();render();$('#events-grid').scrollIntoView({behavior:'smooth',block:'start'});return;}
     const overviewDay=event.target.closest('[data-overview-day]');if(overviewDay){setPage('calendar');state.day=overviewDay.dataset.overviewDay;state.month=state.day.slice(0,7);render();return;}
-    const range=event.target.closest('[data-range]');if(range){state.range=range.dataset.range;state.limit=12;render();return;}
+    const range=event.target.closest('[data-range]');if(range){state.range=range.dataset.range;state.limit=12;saveFilters();render();return;}
     const personaBtn=event.target.closest('[data-persona]');if(personaBtn){applyPersona(personaBtn.dataset.persona);return;}
     const interest=event.target.closest('[data-interest]');if(interest){state.persona='';state.interests=state.interests.includes(interest.dataset.interest)?state.interests.filter(id=>id!==interest.dataset.interest):[...state.interests,interest.dataset.interest];state.limit=12;savePrefs();render();return;}
     const plannerInterest=event.target.closest('[data-planner-interest]');if(plannerInterest){const value=plannerInterest.dataset.plannerInterest;state.planner.interests=state.planner.interests.includes(value)?state.planner.interests.filter(item=>item!==value):[...state.planner.interests,value];state.plannerResult=null;renderPlannerInterests();renderPlannerResults();return;}
@@ -649,9 +667,9 @@
   });
   $('#search-form').addEventListener('submit',event=>{event.preventDefault();clearTimeout(searchTimer);state.search=$('#search-input').value.trim();state.limit=12;render();});
   $('#search-input').addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{state.search=$('#search-input').value.trim();state.limit=12;render();},200);});
-  $('#district-filter').addEventListener('change',event=>{state.district=event.target.value;state.limit=12;render();});
-  $('#price-filter').addEventListener('change',event=>{state.price=event.target.value;state.limit=12;render();});
-  $('#sort-select').addEventListener('change',event=>{state.sort=event.target.value;state.limit=12;render();});
+  $('#district-filter').addEventListener('change',event=>{state.district=event.target.value;state.limit=12;saveFilters();render();});
+  $('#price-filter').addEventListener('change',event=>{state.price=event.target.value;state.limit=12;saveFilters();render();});
+  $('#sort-select').addEventListener('change',event=>{state.sort=event.target.value;state.limit=12;saveFilters();render();});
   $('#recommend-budget').addEventListener('change',event=>{state.persona='';state.budget=event.target.value;state.limit=12;savePrefs();render();});
   $('#planner-event-select').addEventListener('change',event=>{const item=state.events.find(candidate=>candidate.id===event.target.value);if(item)selectPlannerEvent(item);else{state.plannerResult=null;renderPlannerResults();}});
   $('#planner-purpose').addEventListener('change',()=>{syncPlannerForm();state.plannerResult=null;renderPlannerResults();});
@@ -679,6 +697,9 @@
   $('#install-button').addEventListener('click',async()=>{if(!installPrompt)return;await installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;$('#install-button').hidden=true;});
   if(!SNAPSHOT&&'serviceWorker'in navigator&&['https:','http:'].includes(location.protocol))navigator.serviceWorker.register('./sw.js').catch(()=>{});
   initializePlanner();
-  setPage(location.hash.slice(1)||'discover',false);
+  const initialPage=location.hash.slice(1)||'discover';
+  if(initialPage!=='discover'){state.category='all';state.range='all';state.district='all';state.price='all';state.sort='date';}
+  $('#district-filter').value=state.district;$('#price-filter').value=state.price;$('#sort-select').value=state.sort;
+  setPage(initialPage,false,true);
   loadEvents();loadAttractions();
 })();
