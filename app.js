@@ -1,6 +1,9 @@
 'use strict';
 (() => {
   const SNAPSHOT=window.__RADAR_SNAPSHOT__;
+  const BUILTIN_SOURCE={"name":"厦门核心景点数据表（扩充版）","asOf":"2026-12-15","note":"开放时间、门票、预约要求为参考值，请在出发前核对官方渠道。","records":50,"fields":["id","name","district","category","visitHours","openingHours","ticket","interests","reservation","booking","verification","notes"]};
+  const BUILTIN_ATTRACTIONS=[{"id":"attr-1","name":"厦门大学（思明校区）","district":"思明","category":"历史人文/校园","visitHours":1.5,"openingHours":"以预约时段为准（约8:00-17:30）","ticket":"免费","interests":["人文","摄影","校园"],"reservation":"需预约","booking":"厦门大学访客预约系统公众号","verification":"较可靠","notes":"需提前约3天预约，名额有限，带身份证入校"},{"id":"attr-2","name":"南普陀寺","district":"思明","category":"宗教/历史人文","visitHours":1,"openingHours":"8:00-17:30（参考）","ticket":"免费","interests":["人文","宗教","素食"],"reservation":"需预约","booking":"厦门南普陀寺公众号","verification":"较可靠","notes":"免费但需实名预约，登五老峰需另行预约"},{"id":"attr-3","name":"厦门园林植物园","district":"思明","category":"自然风光","visitHours":2.5,"openingHours":"6:30-17:30（参考）","ticket":"30元","interests":["自然","摄影","亲子"],"reservation":"需预约","booking":"厦门园林植物园公众号","verification":"较可靠","notes":"雨林区定时喷雾，适合拍照，建议错峰"},{"id":"attr-4","name":"沙坡尾","district":"思明","category":"街区市井","visitHours":1.5,"openingHours":"全天","ticket":"免费","interests":["文艺","美食","摄影"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"老渔港改造，咖啡馆和文创店集中"},{"id":"attr-5","name":"八市（第八市场）","district":"思明","category":"街区市井","visitHours":1,"openingHours":"早市为主，约6:00-13:00","ticket":"免费","interests":["美食","市井"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"海鲜和小吃集中，上午最热闹"},{"id":"attr-6","name":"中山路步行街","district":"思明","category":"街区市井","visitHours":1.5,"openingHours":"全天，店铺约10:00-22:00","ticket":"免费","interests":["美食","购物","夜景"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"骑楼老街，晚上灯光更好看"},{"id":"attr-7","name":"环岛路","district":"思明","category":"海滨","visitHours":1.5,"openingHours":"全天","ticket":"免费","interests":["海景","骑行","摄影"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"可租自行车，日出日落时段最佳"},{"id":"attr-8","name":"曾厝垵","district":"思明","category":"街区市井","visitHours":1.5,"openingHours":"全天","ticket":"免费","interests":["美食","文创","民宿"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"小吃和民宿集中，节假日较拥挤"},{"id":"attr-9","name":"胡里山炮台","district":"思明","category":"历史人文","visitHours":1.5,"openingHours":"8:00-18:00（夏季延至19:00）","ticket":"25元","interests":["历史","亲子"],"reservation":"无需预约","booking":"现场或线上购票","verification":"较可靠","notes":"每天10:00、14:00有火炮演示"},{"id":"attr-10","name":"白城沙滩","district":"思明","category":"海滨","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["海景","散步"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"紧邻厦大，适合看海发呆"},{"id":"attr-11","name":"华侨博物院","district":"思明","category":"艺术展馆","visitHours":1.5,"openingHours":"周二至周日9:00-18:00，周一闭馆","ticket":"免费","interests":["历史","华侨文化"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"17:30停止入馆，周一闭馆"},{"id":"attr-12","name":"厦门市博物馆","district":"思明","category":"艺术展馆","visitHours":1.5,"openingHours":"周二至周五9:00-17:30，周末至20:00，周一闭馆","ticket":"免费","interests":["历史","民俗"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"有闽台民俗和石雕展"},{"id":"attr-13","name":"厦门科技馆","district":"思明","category":"艺术展馆/亲子","visitHours":2,"openingHours":"9:00-17:00，周一闭馆","ticket":"主展厅40元，通票60元","interests":["亲子","科技"],"reservation":"无需预约","booking":"现场或线上购票","verification":"较可靠","notes":"16:00停止入场，周一闭馆"},{"id":"attr-14","name":"铁路文化公园","district":"思明","category":"公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["散步","摄影"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"老铁路改造的带状公园"},{"id":"attr-15","name":"猫街（顶澳仔）","district":"思明","category":"街区市井","visitHours":0.5,"openingHours":"全天","ticket":"免费","interests":["文创","拍照"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"猫咪主题涂鸦街，紧邻厦大"},{"id":"attr-16","name":"海湾公园","district":"思明","category":"公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["海景","日落","散步"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"看日落的好位置"},{"id":"attr-17","name":"鼓浪屿","district":"鼓浪屿","category":"历史人文/海岛","visitHours":4,"openingHours":"全天（船班约7:00-17:30）","ticket":"船票35元（往返）","interests":["人文","建筑","摄影"],"reservation":"需预约","booking":"厦门轮渡有限公司公众号","verification":"较可靠","notes":"游客从东渡邮轮中心或嵩屿码头上岛，岛上小景点另收费"},{"id":"attr-18","name":"五缘湾湿地公园","district":"湖里","category":"自然风光","visitHours":1.5,"openingHours":"全天","ticket":"免费","interests":["自然","亲子","散步"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"天鹅湖可看黑天鹅，适合慢慢走"},{"id":"attr-19","name":"惠和石文化园","district":"湖里","category":"艺术展馆","visitHours":1.5,"openingHours":"8:30-17:30（参考）","ticket":"60-70元","interests":["文化","亲子"],"reservation":"无需预约","booking":"现场或线上","verification":"较可靠","notes":"石雕文化主题，门票以景区公告为准"},{"id":"attr-20","name":"忠仑公园","district":"湖里","category":"公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["散步","亲子"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"花海和儿童游乐区"},{"id":"attr-21","name":"桥梁博物馆","district":"湖里","category":"艺术展馆","visitHours":1,"openingHours":"周二至周日9:00-11:30、13:30-16:00","ticket":"免费","interests":["工程","亲子"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"位于海沧大桥东岸锚碇内，周一闭馆"},{"id":"attr-22","name":"集美学村","district":"集美","category":"历史人文","visitHours":1.5,"openingHours":"全天（以开放区域为准）","ticket":"免费","interests":["人文","建筑","摄影"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"嘉庚建筑群，龙舟池一带适合散步"},{"id":"attr-23","name":"嘉庚公园（陈嘉庚纪念胜地）","district":"集美","category":"历史人文","visitHours":1.5,"openingHours":"8:00-24:00","ticket":"免费","interests":["人文","历史"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"含鳌园、陈嘉庚纪念馆"},{"id":"attr-24","name":"厦门园林博览苑（园博苑）","district":"集美","category":"公园绿地/园林","visitHours":3,"openingHours":"6:00-24:00","ticket":"免费开放，内有收费游玩项目","interests":["园林","亲子","摄影"],"reservation":"需预约","booking":"厦门园博苑公众号","verification":"较可靠","notes":"面积大，建议预留半天；园内儿童公园需预约"},{"id":"attr-25","name":"集美人文馆（集美塔）","district":"集美","category":"艺术展馆","visitHours":1.5,"openingHours":"周二至周日9:00-17:30，周一闭馆","ticket":"免费","interests":["人文","历史"],"reservation":"需预约","booking":"集美旅游公众号","verification":"较可靠","notes":"17:00停止入馆，需提前预约名额"},{"id":"attr-26","name":"厦门儿童公园","district":"海沧","category":"公园绿地/亲子","visitHours":2,"openingHours":"8:00-21:00","ticket":"免费（部分项目收费）","interests":["亲子"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"无动力游乐设施多，适合带娃"},{"id":"attr-27","name":"演武大桥观景平台","district":"思明","category":"海滨","visitHours":0.5,"openingHours":"全天","ticket":"免费","interests":["海景","夜景","散步","摄影"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"离双子塔近，晚上看海和灯光都合适"},{"id":"attr-28","name":"白鹭洲公园","district":"思明","category":"公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["散步","亲子","摄影"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"筼筜湖边，市民休闲地，傍晚很多本地人"},{"id":"attr-29","name":"上李水库公园","district":"思明","category":"公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["自然","散步","摄影"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"山水水库步道，人少清静"},{"id":"attr-30","name":"筼筜湖湖滨步道","district":"思明","category":"公园绿地","visitHours":0.5,"openingHours":"全天","ticket":"免费","interests":["散步","夜景","海景"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"环湖步道，夜景不错"},{"id":"attr-31","name":"厦门美术馆","district":"思明","category":"艺术展馆","visitHours":1,"openingHours":"周二至周日9:00-17:00，周一闭馆","ticket":"免费","interests":["人文","文艺","拍照"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"展览随档期变化，出发前看公告"},{"id":"attr-32","name":"鹭江道与轮渡码头","district":"思明","category":"街区市井","visitHours":0.5,"openingHours":"全天","ticket":"免费","interests":["海景","散步","夜景"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"可以看鼓浪屿全景，夜里灯光好看"},{"id":"attr-33","name":"鸿山公园","district":"思明","category":"公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["散步","摄影","日落"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"登高看海和老城区，爬坡不长"},{"id":"attr-34","name":"厦门海堤纪念公园","district":"湖里","category":"海滨/公园绿地","visitHours":0.5,"openingHours":"全天","ticket":"免费","interests":["海景","散步","历史"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"海边栈道，能看到跨海堤遗迹"},{"id":"attr-35","name":"五缘湾商业街","district":"湖里","category":"街区市井","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["美食","购物","夜景"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"吃饭逛街都方便，晚上热闹"},{"id":"attr-36","name":"湖里公园","district":"湖里","category":"公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["散步","亲子"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"老牌社区公园，树荫多"},{"id":"attr-37","name":"杏林湾水库绿道","district":"集美","category":"公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["自然","散步","日落"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"沿水绿道，适合骑车散步"},{"id":"attr-38","name":"灵玲国际马戏城","district":"集美","category":"亲子","visitHours":2,"openingHours":"以演出场次为准，出发前查询","ticket":"演出票另计","interests":["亲子","文艺","科技"],"reservation":"需预约","booking":"景区官方渠道","verification":"一般","notes":"演出时间和票价按当天场次，需提前订票"},{"id":"attr-39","name":"海沧湾公园","district":"海沧","category":"海滨/公园绿地","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["海景","日落","散步","亲子"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"看海和日落的好地方，有儿童活动区"},{"id":"attr-40","name":"青礁慈济祖宫","district":"海沧","category":"历史人文","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["历史","人文","民俗"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"闽南民间信俗场所，保生大帝祖庙"},{"id":"attr-41","name":"海沧区文化中心","district":"海沧","category":"艺术展馆","visitHours":1,"openingHours":"周二至周日开放，周一闭馆（以现场为准）","ticket":"免费","interests":["人文","文化","亲子"],"reservation":"无需预约","booking":"现场","verification":"一般","notes":"展览和活动时间以现场公告为准"},{"id":"attr-42","name":"同安影视城","district":"同安","category":"历史人文","visitHours":2,"openingHours":"8:00-18:00（参考）","ticket":"约25元","interests":["历史","建筑","拍照"],"reservation":"无需预约","booking":"现场或线上","verification":"一般","notes":"仿古建筑群，适合拍照，门票以景区为准"},{"id":"attr-43","name":"梵天寺","district":"同安","category":"宗教/历史人文","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["宗教","人文","历史"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"闽南古刹，进寺请保持安静"},{"id":"attr-44","name":"环东海域浪漫线","district":"同安","category":"海滨","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["海景","骑行","日落","散步"],"reservation":"无需预约","booking":"现场","verification":"较可靠","notes":"海边慢行道，可租自行车"},{"id":"attr-45","name":"大嶝岛战地观光园","district":"翔安","category":"历史人文","visitHours":1.5,"openingHours":"8:00-18:00（参考）","ticket":"免费，部分项目收费","interests":["历史","人文","亲子"],"reservation":"无需预约","booking":"现场","verification":"一般","notes":"需坐车到岛上，留足路上时间"},{"id":"attr-46","name":"香山风景区","district":"翔安","category":"公园绿地","visitHours":1.5,"openingHours":"全天","ticket":"免费","interests":["自然","散步","摄影"],"reservation":"无需预约","booking":"现场","verification":"一般","notes":"山不高，适合慢慢走"},{"id":"attr-47","name":"澳头渔港","district":"翔安","category":"街区市井","visitHours":1,"openingHours":"全天","ticket":"免费","interests":["美食","海景","市井"],"reservation":"无需预约","booking":"现场","verification":"一般","notes":"渔港小镇，吃海鲜，看渔船"},{"id":"attr-48","name":"菽庄花园","district":"鼓浪屿","category":"园林/历史人文","visitHours":1,"openingHours":"8:00-18:00（参考）","ticket":"约30元","interests":["园林","人文","摄影"],"reservation":"无需预约","booking":"现场或线上","verification":"较可靠","notes":"在鼓浪屿岛上，需另留船程和门票"},{"id":"attr-49","name":"日光岩","district":"鼓浪屿","category":"自然风光","visitHours":1,"openingHours":"8:00-18:00（参考）","ticket":"约60元","interests":["摄影","自然","海景"],"reservation":"无需预约","booking":"现场或线上","verification":"较可靠","notes":"岛上制高点，需另留船程和门票"},{"id":"attr-50","name":"皓月园","district":"鼓浪屿","category":"历史人文","visitHours":0.5,"openingHours":"全天（以现场为准）","ticket":"免费","interests":["历史","海景","散步"],"reservation":"无需预约","booking":"现场","verification":"一般","notes":"郑成功像，海边雕塑园，需另留船程"}];
+  // 数据内嵌：避免外部文件路径/缓存问题，保证行程规划一定能拿到景点
   const $ = selector => document.querySelector(selector);
   const $$ = selector => [...document.querySelectorAll(selector)];
   const CATEGORIES = [
@@ -368,6 +371,9 @@
     }).join('');
     $('#attraction-more').hidden=filtered.length<=state.attractionLimit;
     if(!state.attractions.length)$('#attraction-grid').innerHTML=`<div class="attraction-empty">${state.attractionError?`景点资料暂时没载入。${esc(state.attractionError)}`:'景点资料正在载入。'}</div>`;
+    const facts=document.querySelectorAll('.side-note-facts span');
+    if(facts[0])facts[0].textContent=state.attractions.length+' 个景点';
+    if(facts[1])facts[1].textContent=new Set(state.attractions.map(a=>cleanDistrict(a.district))).size+' 个区域';
   }
   function attractionDetail(id) {
     const item=state.attractions.find(place=>place.id===id);if(!item)return;
@@ -429,6 +435,54 @@
     if(slot.end-slot.start<30)return {error:'这段空档不到半小时，建议把时间留给活动和交通。'};
     return {slot,hours:(slot.end-slot.start)/60,alternates:slots.length>1};
   }
+
+  // 宽松排程：不卡开放时间，保证一定能给出一条带时间轴的路线
+  function looseSchedule(places,window){
+    const reserve=Math.min(state.planner.transferMinutes,15);
+    let cursor=window.slot.start+reserve;const schedule=[];
+    for(const place of places){
+      const dur=Math.max(30,Math.round((Number(place.visitHours)||1)*60));
+      const start=cursor,end=start+dur;
+      schedule.push({start,end,duration:dur,openingConfirmed:false});
+      cursor=end+reserve;
+    }
+    return {schedule,hours:(cursor-reserve-window.slot.start)/60,reserveMinutes:reserve*places.length,estimated:true};
+  }
+  // 第二级降级：忽略闭馆/开放时间/预算，只要求时长能塞进空档
+  function rankAttractionsLoose(window) {
+    const p=state.planner,profile=PURPOSES[p.purpose]||PURPOSES.other;
+    return state.attractions.map(item=>{
+      const duration=Number(item.visitHours);
+      if(!Number.isFinite(duration)||duration<=0)return null;
+      const need=duration+0.25;
+      if(need>window.hours+0.01)return null;
+      const price=attractionTicket(item),tags=item.interests||[],type=String(item.category||'');
+      const purposeMatches=profile.tags.filter(tag=>tags.includes(tag)).length;
+      const typeMatches=profile.types.some(tag=>type.includes(tag));
+      const personalMatches=p.interests.filter(tag=>tags.includes(tag)).length;
+      const areaScore=p.area?(cleanDistrict(item.district)===p.area?3:0):0;
+      const score=Math.min(4,purposeMatches+(typeMatches?1:0))+Math.min(4,personalMatches*2)+areaScore+(price===0?2:0)+(window.hours>=duration*2?1:0);
+      const reasons=[];
+      if(personalMatches)reasons.push('符合你选的'+p.interests.filter(tag=>tags.includes(tag)).slice(0,2).join('、'));
+      if(purposeMatches>=2)reasons.push('适合'+profile.label);
+      if(areaScore)reasons.push('同在'+p.area+'区域');
+      reasons.push('建议游玩约 '+duration+' 小时');
+      if(price===0)reasons.push('免门票');
+      return {...item,score,fit:{fit:true,opening:'开放时间需核对',duration,required:need,price,island:item.name.includes('鼓浪屿')},reasons};
+    }).filter(Boolean).sort((a,b)=>b.score-a.score||a.fit.duration-b.fit.duration||a.name.localeCompare(b.name,'zh-CN'));
+  }
+  // 第三级兜底：不设时长门槛，推荐最短、最贴合兴趣的经典去处
+  function rankAttractionsFallback(window){
+    const p=state.planner;
+    return state.attractions.slice().sort((a,b)=>{
+      const pa=INTERESTS.filter(tag=>(a.interests||[]).includes(tag)&&p.interests.includes(tag)).length;
+      const pb=INTERESTS.filter(tag=>(b.interests||[]).includes(tag)&&p.interests.includes(tag)).length;
+      return pb-pa||Number(a.visitHours||9)-Number(b.visitHours||9);
+    }).slice(0,6).map(item=>{
+      const duration=Number(item.visitHours)||1,price=attractionTicket(item);
+      return {...item,score:0,fit:{fit:true,opening:'开放时间需核对',duration,required:duration,price,island:item.name.includes('鼓浪屿')},reasons:['厦门经典去处','建议游玩约 '+duration+' 小时'].concat(price===0?['免门票']:[])};
+    });
+  }
   function fitAttraction(item,window) {
     const duration=Number(item.visitHours);if(!Number.isFinite(duration)||duration<=0)return {fit:false,reason:'表格没有建议游玩时长'};
     const hours=placeHours(item,state.planner.date,window.slot.start,window.slot.end,duration);
@@ -473,14 +527,43 @@
     syncPlannerForm();const p=state.planner;
     if(!p.date)return {error:'先选活动日期。'};
     if(!p.title&&!p.purpose)return {error:'先填写你要参加的活动。'};
-    const window=plannerWindow();if(window.error)return window;
-    const candidates=rankAttractions(window);
+    const notes=[];
+    let win=plannerWindow();
+    if(win.error){
+      // 空档和活动挨太近或太短：不直接报错，改用整段空档排
+      let fs=minutesOf(p.freeStart),fe=minutesOf(p.freeEnd);
+      if(fs===null||fe===null||fe<=fs){fs=9*60;fe=16*60;notes.push('没读到有效的游览时间，这里先按 09:00–16:00 给你排，具体时间自己再调一下。');}
+      else notes.push('你留的空档跟活动挨得比较近，这里先按整段空档给你排，具体到场时间自己再调一下。');
+      win={slot:{start:fs,end:fe,label:'整段空档（已按可用时间调整）'},hours:(fe-fs)/60,alternates:false};
+    }
+    let candidates=rankAttractions(win);
+    // 降级1：交通预留缩到15分钟
+    if(!candidates.length&&p.transferMinutes>15){
+      p.transferMinutes=15;
+      candidates=rankAttractions(win);
+      if(candidates.length)notes.push('原来的交通预留偏多，已经临时缩到 15 分钟才排出景点；实际路程请按地图留足时间。');
+    }
+    // 降级2：放宽开放时间和门票限制
+    if(!candidates.length){
+      candidates=rankAttractionsLoose(win);
+      if(candidates.length)notes.push('按你填的条件没找到完全合适的，已经放宽开放时间和门票限制，先给你排几处能放进去的；出发前请再核对。');
+    }
+    // 降级3：兜底推荐经典去处
+    if(!candidates.length){
+      candidates=rankAttractionsFallback(win);
+      if(candidates.length)notes.push('空档太短，连最短的景点也放不进去，这里给你推荐几处厦门经典去处作参考，具体时间自己安排。');
+    }
+    if(!candidates.length)return {error:'景点资料还没载入，请刷新页面再试。'};
     const routes=[];
-    const single=candidates.map(place=>({place,plan:scheduleRoute([place],window)})).find(item=>item.plan);
+    const single=candidates.map(place=>({place,plan:scheduleRoute([place],win)})).find(item=>item.plan);
     if(single)routes.push({label:'只逛一处，轻松一些',description:`挑一处符合你兴趣的景点，开始游览前留 ${p.transferMinutes} 分钟用于交通和休息。`,places:[single.place],...single.plan});
-    const combo=knapsackRoute(candidates,window);
-    if(combo&&(state.planner.pace==='normal'||window.hours>=5.5))routes.push({label:`${combo.cluster} · ${combo.places.length} 个景点`,description:`在同一片区挑选 ${combo.places.length} 处景点，安排先后顺序。开始游览前、每两处景点之间各留 ${p.transferMinutes} 分钟，实际路程请查地图。`,places:combo.places,schedule:combo.schedule,hours:combo.hours,reserveMinutes:combo.reserveMinutes,algorithm:{method:'0/1 背包 + 同片区顺序比较',value:combo.value,budget:combo.fare,capacity:window.hours}});
-    return {window,routes,candidates:candidates.slice(0,6),activity:p,source:state.attractionSource};
+    const combo=knapsackRoute(candidates,win);
+    if(combo&&(p.pace==='normal'||win.hours>=5.5))routes.push({label:`${combo.cluster} · ${combo.places.length} 个景点`,description:`在同一片区挑选 ${combo.places.length} 处景点，安排先后顺序。开始游览前、每两处景点之间各留 ${p.transferMinutes} 分钟，实际路程请查地图。`,places:combo.places,schedule:combo.schedule,hours:combo.hours,reserveMinutes:combo.reserveMinutes,algorithm:{method:'0/1 背包 + 同片区顺序比较',value:combo.value,budget:combo.fare,capacity:win.hours}});
+    if(!routes.length){
+      const picks=candidates.slice(0,2),loose=looseSchedule(picks,win);
+      if(loose)routes.push({label:'参考路线',description:'按你选的兴趣排的参考安排，开放时间和实际路程出发前再核对。',places:picks,...loose});
+    }
+    return {window:win,routes,candidates:candidates.slice(0,6),activity:p,source:state.attractionSource,notes,relaxed:notes.length>0};
   }
   function attractionLine(item,schedule,order) {
     const itemPrice=attractionTicket(item),price=itemPrice===null?'门票待确认':itemPrice===0?item.ticket:`门票约 ¥${itemPrice}${item.ticket.includes('-')||item.ticket.includes('～')?'起':''}`;
@@ -494,6 +577,7 @@
     if(result.error){section.innerHTML=`<div class="planner-error">${icon('info')}<span>${esc(result.error)}</span></div>`;return;}
     if(!result.candidates.length){section.innerHTML=`<div class="planner-result-heading"><div class="section-kicker">行程建议</div><h2>暂时没有符合条件的景点</h2><p>可以调整可游览时间、门票预算或兴趣标签，再试一次。</p></div><div class="planner-method-note">${esc(state.attractionSource?.note||'景点信息为参考值，出发前请查看官方消息。')}</div>`;return;}
     const {activity,window}=result;
+    const notesHTML=(result.notes&&result.notes.length)?`<div style="margin:14px 0;padding:12px 16px;border-radius:12px;background:rgba(255,214,140,.30);border:1px solid rgba(180,120,40,.35);color:#6b5216;font-size:13px;line-height:1.7">${result.notes.map(n=>`<p style="margin:2px 0">${icon('info')} ${esc(n)}</p>`).join('')}</div>`:'';
     const eventTime=activity.startTime?`${activity.startTime}${activity.endTime?` — ${activity.endTime}`:''}`:'活动具体时间未填写';
     const routeCards=result.routes.map((route,index)=>{
       const prices=route.places.map(attractionTicket),known=prices.every(price=>price!==null);
@@ -502,7 +586,7 @@
       return `<article class="route-option"><div class="route-option-heading"><div><span class="route-option-label">路线 ${index+1}</span><h3>${esc(route.label)}</h3><p>${esc(route.description)}</p></div><span class="route-clock">约 ${esc(route.hours.toFixed(1))} 小时</span></div><div class="route-summary"><span>${esc(fare)}</span><span>交通与休息预留 ${esc(route.reserveMinutes)} 分钟</span></div><div class="route-places"><ol class="route-timeline">${route.places.map((place,placeIndex)=>attractionLine(place,route.schedule[placeIndex],placeIndex)).join('')}</ol></div><div class="route-reasons">${[...new Set(route.places.flatMap(place=>place.reasons).slice(0,5))].map(reason=>`<span>${esc(reason)}</span>`).join('')}</div><div class="route-actions"><button class="secondary-button route-download" data-download-route="${index}">${icon('calendar')}保存这份行程</button><button class="secondary-button route-copy" data-copy-route="${index}">复制行程文字</button></div></article>`;
     }).join('');
     const candidateCards=result.candidates.map(item=>`<article class="suggestion-card"><div class="suggestion-card-head"><span>${esc(cleanDistrict(item.district))}</span><span>游览约 ${esc(item.visitHours)} 小时</span></div><h3>${esc(item.name)}</h3><p>${esc(item.category)} · ${esc(item.ticket)}</p><div class="suggestion-reasons">${item.reasons.slice(0,3).map(reason=>`<span>${esc(reason)}</span>`).join('')}</div><button class="text-button" data-attraction="${esc(item.id)}">开放时间和预约情况</button></article>`).join('');
-    section.innerHTML=`<div class="planner-result-heading"><div class="section-kicker">行程建议</div><h2>按你填的时间，推荐这几处</h2><p><strong>${esc(activity.title||PURPOSES[activity.purpose]?.label||'活动')}</strong> · ${esc(fullDay(activity.date))} · ${esc(eventTime)}${activity.venue?` · ${esc(activity.venue)}`:''}</p><div class="available-slot">${esc(window.slot.label)} · ${esc(timeText(window.slot.start))}–${esc(timeText(window.slot.end))} · 共约 ${esc(window.hours.toFixed(1))} 小时${window.alternates?' · 按较长的一段空档安排':''}</div></div><div class="route-options">${routeCards}</div><div class="planner-result-heading suggestions-heading"><div class="section-kicker">可选景点</div><h2>想换个地方？看看其他备选</h2><p>可以用这些景点替换上面的安排；每处都按你填写的条件筛选。</p></div><div class="suggestion-grid">${candidateCards}</div><details class="planner-method"><summary>这条路线怎么选出来的？</summary><div><p>先排除明确闭馆、时间不够或超过预算的景点，再按来厦目的和兴趣匹配。背包模型会在你留出的时间与门票预算内，选出更符合偏好的景点组合。门票只按表列基础参考价计算，不含餐饮、交通和另收费项目。</p><p>多景点方案目前只从网站预先整理的六个片区中选择。程序会尝试不同的游览顺序，并参考旅行商问题处理多地点先后顺序；开始游览前和景点间各留出你设置的交通、休息时间。同区景点优先，但不代表离场馆近；实际交通用时需要查地图。</p><p>景点表没有坐标和实时交通数据，所以不能算最短路线，也不代表实际导航。部分开放时间只有大致说明，出发前请查地图和景点官方信息。</p></div></details><div class="planner-method-note">${esc(result.source?.note||'景点资料为参考值，出发前请查看官方消息。')}${activity.purpose==='marathon'?' 目前没有马拉松赛道和终点位置，不能判断景点是否在赛道附近。':''}${result.candidates.some(item=>item.fit.island)?' 去鼓浪屿还要留出往返码头和候船时间，船票不包括岛上所有景点门票。':''}</div>`;
+    section.innerHTML=`<div class="planner-result-heading"><div class="section-kicker">行程建议</div><h2>按你填的时间，推荐这几处</h2><p><strong>${esc(activity.title||PURPOSES[activity.purpose]?.label||'活动')}</strong> · ${esc(fullDay(activity.date))} · ${esc(eventTime)}${activity.venue?` · ${esc(activity.venue)}`:''}</p><div class="available-slot">${esc(window.slot.label)} · ${esc(timeText(window.slot.start))}–${esc(timeText(window.slot.end))} · 共约 ${esc(window.hours.toFixed(1))} 小时${window.alternates?' · 按较长的一段空档安排':''}</div>${notesHTML}</div><div class="route-options">${routeCards}</div><div class="planner-result-heading suggestions-heading"><div class="section-kicker">可选景点</div><h2>想换个地方？看看其他备选</h2><p>可以用这些景点替换上面的安排；每处都按你填写的条件筛选。</p></div><div class="suggestion-grid">${candidateCards}</div><details class="planner-method"><summary>这条路线怎么选出来的？</summary><div><p>先排除明确闭馆、时间不够或超过预算的景点，再按来厦目的和兴趣匹配。背包模型会在你留出的时间与门票预算内，选出更符合偏好的景点组合。门票只按表列基础参考价计算，不含餐饮、交通和另收费项目。</p><p>多景点方案目前只从网站预先整理的六个片区中选择。程序会尝试不同的游览顺序，并参考旅行商问题处理多地点先后顺序；开始游览前和景点间各留出你设置的交通、休息时间。同区景点优先，但不代表离场馆近；实际交通用时需要查地图。</p><p>景点表没有坐标和实时交通数据，所以不能算最短路线，也不代表实际导航。部分开放时间只有大致说明，出发前请查地图和景点官方信息。</p></div></details><div class="planner-method-note">${esc(result.source?.note||'景点资料为参考值，出发前请查看官方消息。')}${activity.purpose==='marathon'?' 目前没有马拉松赛道和终点位置，不能判断景点是否在赛道附近。':''}${result.candidates.some(item=>item.fit.island)?' 去鼓浪屿还要留出往返码头和候船时间，船票不包括岛上所有景点门票。':''}</div>`;
   }
   function renderPlanner() {
     renderPlannerOptions();renderPlannerInterests();renderPlannerResults();renderAttractionLibrary();
@@ -625,6 +709,7 @@
     if(state.meta.refreshing&&!refreshTimer)pollRefresh();
   }
   async function loadAttractions() {
+    if(Array.isArray(BUILTIN_ATTRACTIONS)&&BUILTIN_ATTRACTIONS.length){state.attractions=BUILTIN_ATTRACTIONS;state.attractionSource=BUILTIN_SOURCE;state.attractionError='';render();return;}
     if(location.protocol==='file:'&&window.__RADAR_SNAPSHOT__){const S=window.__RADAR_SNAPSHOT__;state.attractions=Array.isArray(S.attractions)?S.attractions:[];state.attractionSource=S.attractionSource||null;state.attractionError=state.attractions.length?'':'预览文件没有附带景点资料。';render();return;}
     const paths=['./data/attractions.json','./attractions.json'];
     let payload=null,lastError=null;
