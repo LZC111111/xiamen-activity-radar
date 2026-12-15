@@ -1,9 +1,9 @@
 {
   "source": {
-    "name": "厦门核心景点数据表",
-    "asOf": "2026-12-09",
+    "name": "厦门核心景点数据表（扩充版）",
+    "asOf": "2026-12-15",
     "note": "开放时间、门票、预约要求为参考值，请在出发前核对官方渠道。",
-    "records": 26,
+    "records": 50,
     "fields": [
       "id",
       "name",
@@ -43,7 +43,7 @@
       "name": "南普陀寺",
       "district": "思明",
       "category": "宗教/历史人文",
-      "visitHours": 1.0,
+      "visitHours": 1,
       "openingHours": "8:00-17:30（参考）",
       "ticket": "免费",
       "interests": [
@@ -97,7 +97,7 @@
       "name": "八市（第八市场）",
       "district": "思明",
       "category": "街区市井",
-      "visitHours": 1.0,
+      "visitHours": 1,
       "openingHours": "早市为主，约6:00-13:00",
       "ticket": "免费",
       "interests": [
@@ -185,7 +185,7 @@
       "name": "白城沙滩",
       "district": "思明",
       "category": "海滨",
-      "visitHours": 1.0,
+      "visitHours": 1,
       "openingHours": "全天",
       "ticket": "免费",
       "interests": [
@@ -236,7 +236,7 @@
       "name": "厦门科技馆",
       "district": "思明",
       "category": "艺术展馆/亲子",
-      "visitHours": 2.0,
+      "visitHours": 2,
       "openingHours": "9:00-17:00，周一闭馆",
       "ticket": "主展厅40元，通票60元",
       "interests": [
@@ -253,7 +253,7 @@
       "name": "铁路文化公园",
       "district": "思明",
       "category": "公园绿地",
-      "visitHours": 1.0,
+      "visitHours": 1,
       "openingHours": "全天",
       "ticket": "免费",
       "interests": [
@@ -287,7 +287,7 @@
       "name": "海湾公园",
       "district": "思明",
       "category": "公园绿地",
-      "visitHours": 1.0,
+      "visitHours": 1,
       "openingHours": "全天",
       "ticket": "免费",
       "interests": [
@@ -305,7 +305,7 @@
       "name": "鼓浪屿",
       "district": "鼓浪屿",
       "category": "历史人文/海岛",
-      "visitHours": 4.0,
+      "visitHours": 4,
       "openingHours": "全天（船班约7:00-17:30）",
       "ticket": "船票35元（往返）",
       "interests": [
@@ -358,7 +358,7 @@
       "name": "忠仑公园",
       "district": "湖里",
       "category": "公园绿地",
-      "visitHours": 1.0,
+      "visitHours": 1,
       "openingHours": "全天",
       "ticket": "免费",
       "interests": [
@@ -375,7 +375,7 @@
       "name": "桥梁博物馆",
       "district": "湖里",
       "category": "艺术展馆",
-      "visitHours": 1.0,
+      "visitHours": 1,
       "openingHours": "周二至周日9:00-11:30、13:30-16:00",
       "ticket": "免费",
       "interests": [
@@ -427,7 +427,7 @@
       "name": "厦门园林博览苑（园博苑）",
       "district": "集美",
       "category": "公园绿地/园林",
-      "visitHours": 3.0,
+      "visitHours": 3,
       "openingHours": "6:00-24:00",
       "ticket": "免费开放，内有收费游玩项目",
       "interests": [
@@ -462,7 +462,7 @@
       "name": "厦门儿童公园",
       "district": "海沧",
       "category": "公园绿地/亲子",
-      "visitHours": 2.0,
+      "visitHours": 2,
       "openingHours": "8:00-21:00",
       "ticket": "免费（部分项目收费）",
       "interests": [
@@ -472,6 +472,440 @@
       "booking": "现场",
       "verification": "较可靠",
       "notes": "无动力游乐设施多，适合带娃"
+    },
+    {
+      "id": "attr-27",
+      "name": "演武大桥观景平台",
+      "district": "思明",
+      "category": "海滨",
+      "visitHours": 0.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "海景",
+        "夜景",
+        "散步",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "离双子塔近，晚上看海和灯光都合适"
+    },
+    {
+      "id": "attr-28",
+      "name": "白鹭洲公园",
+      "district": "思明",
+      "category": "公园绿地",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "散步",
+        "亲子",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "筼筜湖边，市民休闲地，傍晚很多本地人"
+    },
+    {
+      "id": "attr-29",
+      "name": "上李水库公园",
+      "district": "思明",
+      "category": "公园绿地",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "自然",
+        "散步",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "山水水库步道，人少清静"
+    },
+    {
+      "id": "attr-30",
+      "name": "筼筜湖湖滨步道",
+      "district": "思明",
+      "category": "公园绿地",
+      "visitHours": 0.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "散步",
+        "夜景",
+        "海景"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "环湖步道，夜景不错"
+    },
+    {
+      "id": "attr-31",
+      "name": "厦门美术馆",
+      "district": "思明",
+      "category": "艺术展馆",
+      "visitHours": 1,
+      "openingHours": "周二至周日9:00-17:00，周一闭馆",
+      "ticket": "免费",
+      "interests": [
+        "人文",
+        "文艺",
+        "拍照"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "展览随档期变化，出发前看公告"
+    },
+    {
+      "id": "attr-32",
+      "name": "鹭江道与轮渡码头",
+      "district": "思明",
+      "category": "街区市井",
+      "visitHours": 0.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "海景",
+        "散步",
+        "夜景"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "可以看鼓浪屿全景，夜里灯光好看"
+    },
+    {
+      "id": "attr-33",
+      "name": "鸿山公园",
+      "district": "思明",
+      "category": "公园绿地",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "散步",
+        "摄影",
+        "日落"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "登高看海和老城区，爬坡不长"
+    },
+    {
+      "id": "attr-34",
+      "name": "厦门海堤纪念公园",
+      "district": "湖里",
+      "category": "海滨/公园绿地",
+      "visitHours": 0.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "海景",
+        "散步",
+        "历史"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "海边栈道，能看到跨海堤遗迹"
+    },
+    {
+      "id": "attr-35",
+      "name": "五缘湾商业街",
+      "district": "湖里",
+      "category": "街区市井",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "美食",
+        "购物",
+        "夜景"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "吃饭逛街都方便，晚上热闹"
+    },
+    {
+      "id": "attr-36",
+      "name": "湖里公园",
+      "district": "湖里",
+      "category": "公园绿地",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "散步",
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "老牌社区公园，树荫多"
+    },
+    {
+      "id": "attr-37",
+      "name": "杏林湾水库绿道",
+      "district": "集美",
+      "category": "公园绿地",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "自然",
+        "散步",
+        "日落"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "沿水绿道，适合骑车散步"
+    },
+    {
+      "id": "attr-38",
+      "name": "灵玲国际马戏城",
+      "district": "集美",
+      "category": "亲子",
+      "visitHours": 2,
+      "openingHours": "以演出场次为准，出发前查询",
+      "ticket": "演出票另计",
+      "interests": [
+        "亲子",
+        "文艺",
+        "科技"
+      ],
+      "reservation": "需预约",
+      "booking": "景区官方渠道",
+      "verification": "一般",
+      "notes": "演出时间和票价按当天场次，需提前订票"
+    },
+    {
+      "id": "attr-39",
+      "name": "海沧湾公园",
+      "district": "海沧",
+      "category": "海滨/公园绿地",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "海景",
+        "日落",
+        "散步",
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "看海和日落的好地方，有儿童活动区"
+    },
+    {
+      "id": "attr-40",
+      "name": "青礁慈济祖宫",
+      "district": "海沧",
+      "category": "历史人文",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "历史",
+        "人文",
+        "民俗"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "闽南民间信俗场所，保生大帝祖庙"
+    },
+    {
+      "id": "attr-41",
+      "name": "海沧区文化中心",
+      "district": "海沧",
+      "category": "艺术展馆",
+      "visitHours": 1,
+      "openingHours": "周二至周日开放，周一闭馆（以现场为准）",
+      "ticket": "免费",
+      "interests": [
+        "人文",
+        "文化",
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "一般",
+      "notes": "展览和活动时间以现场公告为准"
+    },
+    {
+      "id": "attr-42",
+      "name": "同安影视城",
+      "district": "同安",
+      "category": "历史人文",
+      "visitHours": 2,
+      "openingHours": "8:00-18:00（参考）",
+      "ticket": "约25元",
+      "interests": [
+        "历史",
+        "建筑",
+        "拍照"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场或线上",
+      "verification": "一般",
+      "notes": "仿古建筑群，适合拍照，门票以景区为准"
+    },
+    {
+      "id": "attr-43",
+      "name": "梵天寺",
+      "district": "同安",
+      "category": "宗教/历史人文",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "宗教",
+        "人文",
+        "历史"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "闽南古刹，进寺请保持安静"
+    },
+    {
+      "id": "attr-44",
+      "name": "环东海域浪漫线",
+      "district": "同安",
+      "category": "海滨",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "海景",
+        "骑行",
+        "日落",
+        "散步"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "较可靠",
+      "notes": "海边慢行道，可租自行车"
+    },
+    {
+      "id": "attr-45",
+      "name": "大嶝岛战地观光园",
+      "district": "翔安",
+      "category": "历史人文",
+      "visitHours": 1.5,
+      "openingHours": "8:00-18:00（参考）",
+      "ticket": "免费，部分项目收费",
+      "interests": [
+        "历史",
+        "人文",
+        "亲子"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "一般",
+      "notes": "需坐车到岛上，留足路上时间"
+    },
+    {
+      "id": "attr-46",
+      "name": "香山风景区",
+      "district": "翔安",
+      "category": "公园绿地",
+      "visitHours": 1.5,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "自然",
+        "散步",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "一般",
+      "notes": "山不高，适合慢慢走"
+    },
+    {
+      "id": "attr-47",
+      "name": "澳头渔港",
+      "district": "翔安",
+      "category": "街区市井",
+      "visitHours": 1,
+      "openingHours": "全天",
+      "ticket": "免费",
+      "interests": [
+        "美食",
+        "海景",
+        "市井"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "一般",
+      "notes": "渔港小镇，吃海鲜，看渔船"
+    },
+    {
+      "id": "attr-48",
+      "name": "菽庄花园",
+      "district": "鼓浪屿",
+      "category": "园林/历史人文",
+      "visitHours": 1,
+      "openingHours": "8:00-18:00（参考）",
+      "ticket": "约30元",
+      "interests": [
+        "园林",
+        "人文",
+        "摄影"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场或线上",
+      "verification": "较可靠",
+      "notes": "在鼓浪屿岛上，需另留船程和门票"
+    },
+    {
+      "id": "attr-49",
+      "name": "日光岩",
+      "district": "鼓浪屿",
+      "category": "自然风光",
+      "visitHours": 1,
+      "openingHours": "8:00-18:00（参考）",
+      "ticket": "约60元",
+      "interests": [
+        "摄影",
+        "自然",
+        "海景"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场或线上",
+      "verification": "较可靠",
+      "notes": "岛上制高点，需另留船程和门票"
+    },
+    {
+      "id": "attr-50",
+      "name": "皓月园",
+      "district": "鼓浪屿",
+      "category": "历史人文",
+      "visitHours": 0.5,
+      "openingHours": "全天（以现场为准）",
+      "ticket": "免费",
+      "interests": [
+        "历史",
+        "海景",
+        "散步"
+      ],
+      "reservation": "无需预约",
+      "booking": "现场",
+      "verification": "一般",
+      "notes": "郑成功像，海边雕塑园，需另留船程"
     }
   ]
 }
