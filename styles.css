@@ -377,6 +377,120 @@ body{
 .result-count{font-size:12px;font-weight:700;color:#5f6b52}
 .nav-count{font-size:11px;font-weight:700}
 .section-kicker{font-size:10px;font-weight:700}
+
+/* ============================================================
+   字体增强第二轮（12-16）：全站字号再放大 + 统一加粗
+   纯增量覆盖，追加在最末，覆盖前面的小字设置
+   ============================================================ */
+/* —— 行程规划结果页 —— */
+.planner-result-heading h2{font-size:28px;font-weight:900}
+.planner-result-heading p,.planner-step-heading p,.planner-side-note>p{font-size:15px;font-weight:600;line-height:1.75}
+.available-slot{font-size:15px;font-weight:700}
+.planner-step-heading h2{font-size:19px;font-weight:800}
+.planner-heading h1{font-size:34px;font-weight:900}
+.form-row>label>span,.planner-interest-group legend>span{font-size:13px;font-weight:600}
+.form-row input,.form-row select,.library-search input,.library-controls select{font-size:16px}
+.planner-submit{font-size:16px;font-weight:800}
+/* 路线卡片 */
+.route-option-heading h3{font-size:20px;font-weight:800}
+.route-option-heading p,.route-summary span{font-size:15px;font-weight:600;line-height:1.7}
+.route-clock{font-size:16px;font-weight:800}
+.route-option-label{font-size:13px;font-weight:700}
+.route-stop-time strong{font-size:18px;font-weight:800}
+.route-stop-time span{font-size:14px;font-weight:600}
+.route-timeline .route-place-copy strong{font-size:19px;font-weight:800;color:#263b2c}
+.route-timeline .route-place-copy small{font-size:15px;font-weight:600;line-height:1.6}
+.route-timeline .route-place-price{font-size:14px;font-weight:700}
+.route-timeline .route-place-price small{font-size:14px}
+.route-reasons span,.suggestion-reasons span,.side-note-facts span{font-size:14px;font-weight:700}
+.route-download,.route-copy{font-size:15px;font-weight:700}
+/* 备选景点卡片（截图主区） */
+.suggestion-card h3{font-size:19px;font-weight:800;line-height:1.45}
+.suggestion-card-head,.suggestion-card>p{font-size:15px;font-weight:600;line-height:1.6}
+.suggestion-card .text-button{font-size:15px;font-weight:700}
+/* 景点库卡片 */
+.attraction-name{font-size:18px;font-weight:800}
+.attraction-region,.attraction-number,.attraction-category,.attraction-meta,.attraction-tags span,.attraction-open,.attraction-card-more{font-size:14px;font-weight:600}
+/* 活动卡片 */
+.card-body h3{font-size:18px;font-weight:800}
+.card-meta{font-size:14px;font-weight:600}
+.card-tag,.card-reason,.card-expired{font-size:13px;font-weight:700}
+/* 通用正文/说明兜底 */
+.detail-summary,.detail-fact,.detail-fact strong,.detail-fact small,.planner-method p,.planner-method-note,.site-footer,.site-footer .text-button,.overview-insight{font-size:14px;font-weight:600;line-height:1.75}
+@media(max-width:540px){
+  .planner-result-heading h2{font-size:23px}
+  .route-timeline .route-place-copy strong{font-size:17px}
+  .route-timeline .route-place-copy small{font-size:13px}
+  .route-stop-time strong{font-size:16px}
+  .suggestion-card h3{font-size:17px}
+  .suggestion-card-head,.suggestion-card>p{font-size:14px}
+}
+
+/* ============================================================
+   全站字体统一放大加粗（12-16 最终版）
+   覆盖导航/首页/筛选/活动卡片/表单/结果/景点库/弹窗/页脚
+   ============================================================ */
+/* 顶部导航 + 品牌 */
+.brand{font-size:19px;font-weight:800}
+.brand small{font-size:13px;font-weight:600}
+.nav-item{font-size:15px;font-weight:700}
+.nav-count{font-size:13px}
+/* Hero */
+.hero-copy>p{font-size:16px;font-weight:600}
+.hero-bottom,.eyebrow,.hero-label,.section-kicker{font-size:14px;font-weight:700}
+/* 搜索 / 分类 / 筛选 */
+.search-box input{font-size:16px;font-weight:600}
+.search-box button{font-size:15px;font-weight:700}
+.category-tab{font-size:15px;font-weight:700}
+.category-tab .category-count{font-size:13px;font-weight:700}
+.filter-chip{font-size:14px;font-weight:700}
+.select-filters select,.results-tools select,.library-controls select{font-size:14px;font-weight:600}
+/* 活动卡片 */
+.card-body h3{font-size:18px;font-weight:800;line-height:1.5}
+.card-meta{font-size:15px;font-weight:600}
+.card-tag,.card-reason,.card-expired{font-size:14px;font-weight:700}
+.card-price{font-size:19px;font-weight:800}
+.card-price small{font-size:14px}
+.card-price.unknown{font-size:14px}
+/* 区块标题 */
+.results-heading h2,.library-heading h2{font-size:27px;font-weight:900}
+.result-count,.updated-label{font-size:14px;font-weight:700}
+/* 日历 / 列表工具 */
+.weekday-row{font-size:15px}
+.calendar-day{font-size:16px;font-weight:700}
+.calendar-day small,.calendar-note,.calendar-note button{font-size:14px}
+/* 行程规划表单区 */
+.planner-heading h1{font-size:35px;font-weight:900}
+.planner-heading p{font-size:17px}
+.planner-step-heading h2{font-size:20px;font-weight:800}
+.planner-step-heading p{font-size:15px;font-weight:600}
+.form-row>label,.planner-interest-group legend{font-size:15px;font-weight:700}
+.form-row>label>span,.planner-interest-group legend>span{font-size:14px;font-weight:600}
+.form-row input,.form-row select,.library-search input{font-size:17px}
+.planner-interest{font-size:14px;font-weight:600}
+.planner-submit{font-size:17px;font-weight:800}
+.planner-side-note>strong{font-size:15px;font-weight:800}
+.planner-side-note>p{font-size:14px;font-weight:600;line-height:1.7}
+.side-note-facts span{font-size:14px;font-weight:700}
+/* 景点库卡片 */
+.attraction-name{font-size:18px;font-weight:800}
+.attraction-region,.attraction-number,.attraction-category,.attraction-meta,.attraction-tags span,.attraction-open,.attraction-card-more{font-size:14px;font-weight:600}
+/* 详情弹窗 */
+.detail-fact,.detail-fact strong,.detail-fact small,.detail-summary,.detail-source,.detail-date-note{font-size:15px;font-weight:600}
+.dialog-title,.attraction-dialog h2,.detail-dialog .dialog-title{font-size:25px;font-weight:800}
+.dialog-price{font-size:28px;font-weight:800}
+/* 页脚 / 通用 */
+.site-footer,.site-footer .text-button,.bottom-note strong,.bottom-note p{font-size:14px;font-weight:600}
+.toast{font-size:15px}
+@media(max-width:540px){
+  .brand{font-size:17px}.nav-item{font-size:13px}
+  .category-tab{font-size:13px}.category-tab .category-count{font-size:11px}
+  .filter-chip{font-size:13px}
+  .card-body h3{font-size:17px}.card-meta{font-size:13px}.card-tag{font-size:13px}
+  .planner-heading h1{font-size:28px}.planner-step-heading h2{font-size:18px}
+  .form-row input,.form-row select{font-size:16px}
+  .planner-interest{font-size:13px}
+}
 .eyebrow{font-weight:700}
 
 
@@ -407,3 +521,110 @@ body{
 
 /* 涂鸦背景：手机端缩小图案，保持清爽 */
 @media(max-width:540px){body{background-size:300px 300px,auto,auto,auto}}
+
+
+/* ============================================================
+   Kimi 视觉方案（12-16）：字体分级系统 + 鲜艳高端配色 + 海滨升级
+   纯增量覆盖，不动 HTML / JS / 功能
+   ============================================================ */
+:root{
+  --font-art:"RadarRound","ZCOOLKuaiLe-Regular","Microsoft YaHei",sans-serif;
+  --font-serif:"Noto Serif SC","Songti SC","SimSun","STSong",serif;
+  --font-sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  --font-mono:"SF Mono",Consolas,"Roboto Mono","Courier New",monospace;
+  --ocean:#006994;--coral:#ff6b6b;--tropical:#06d6a0;--sun:#ffd93d;--violet:#9b59b6;
+}
+
+/* 1) 字体分级：品牌/大标题用本地艺术字；区块标题宋体粗体；正文黑体；数字等宽 */
+.brand>span:last-child{
+  font-family:var(--font-art);
+  background:linear-gradient(100deg,#006994 0%,#0aa6a0 42%,#9b59b6 100%);
+  -webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 1px 1px rgba(0,60,90,.25));
+  letter-spacing:1px;
+}
+.brand small{-webkit-text-fill-color:#6b7a68;color:#6b7a68;font-family:var(--font-sans)}
+.hero h1,#hero-title{font-family:var(--font-art)}
+.overview-intro h2,.results-heading h2,.page-heading h1,.planner-result-heading h2,.library-heading h2,.suggestions-heading h2,.planner-heading h1{
+  font-family:var(--font-serif);font-weight:800;letter-spacing:.5px;
+  text-shadow:0 1px 0 #fff,0 0 12px rgba(0,150,170,.18);
+}
+.card-body h3,.suggestion-card h3,.attraction-name,.route-option-heading h3,.route-timeline .route-place-copy strong,.dialog-title,.attraction-dialog h2{
+  font-family:var(--font-sans);font-weight:800;
+}
+body,input,select,button,p,span,small,li,td,th{font-family:var(--font-sans)}
+.card-price,.dialog-price,.overview-stat strong,.route-clock,.category-count,.nav-count,.result-count,.updated-label,.route-place-price,.overview-card-head strong{
+  font-family:var(--font-mono);font-variant-numeric:tabular-nums;letter-spacing:.3px;
+}
+
+/* 2) 顶部彩虹渐变条（细，不挡内容） */
+html::before{
+  content:"";position:fixed;top:0;left:0;right:0;height:6px;z-index:9999;pointer-events:none;
+  background:linear-gradient(90deg,#ff6b6b 0%,#ffd93d 25%,#06d6a0 50%,#006994 75%,#9b59b6 100%);
+}
+
+/* 3) 底部五色波浪（hero 内 + 页脚上方各一条） */
+.hero-art::before{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:16px;z-index:1;pointer-events:none;opacity:.6;
+  background:linear-gradient(90deg,#006994,#06d6a0,#ffd93d,#ff6b6b,#9b59b6);
+  -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 24' preserveAspectRatio='none'%3E%3Cpath d='M0 10C150 22 300 0 450 10s300 12 450 0 300-2 300-2v16H0Z' fill='%23000'/%3E%3C/svg%3E");
+  mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 24' preserveAspectRatio='none'%3E%3Cpath d='M0 10C150 22 300 0 450 10s300 12 450 0 300-2 300-2v16H0Z' fill='%23000'/%3E%3C/svg%3E");
+  -webkit-mask-size:100% 100%;mask-size:100% 100%;
+}
+.site-footer{position:relative}
+.site-footer::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:8px;
+  background:linear-gradient(90deg,#006994,#06d6a0,#ffd93d,#ff6b6b,#9b59b6);opacity:.7;
+}
+
+/* 4) 强调配色：价格珊瑚红、免费热带绿、选中阳光黄、按钮海洋蓝渐变 */
+.card-price:not(.unknown),.dialog-price{color:#e8554d}
+.card-price small,.dialog-price small{color:#9a9e86}
+.filter-chip.selected,.category-tab.selected{box-shadow:inset 0 0 0 1px rgba(255,217,61,.7)}
+.search-box button,.planner-submit,.primary-button{
+  background:linear-gradient(120deg,#006994,#0aa6a0 60%,#06b98d)!important;
+  color:#fffdf6!important;
+  box-shadow:0 6px 16px rgba(0,105,148,.28);
+  transition:transform .2s,box-shadow .2s,filter .2s;
+}
+.search-box button:hover,.planner-submit:hover,.primary-button:hover{
+  transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,105,148,.4);filter:brightness(1.06);
+}
+
+/* 5) 卡片 hover 上浮 + 轻微放大 */
+.event-card,.attraction-card,.suggestion-card,.route-option{
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.event-card:hover,.attraction-card:hover,.suggestion-card:hover,.route-option:hover{
+  transform:translateY(-6px) scale(1.015);
+  box-shadow:0 18px 40px rgba(20,70,80,.16);
+  z-index:2;
+}
+
+/* 6) 热力图改鲜艳蓝绿色系 */
+.heat-cell.heat-0,.overview-heat-legend .heat-0{background:#eef6f7}
+.heat-cell.heat-1,.overview-heat-legend .heat-1{background:#bfe4e0}
+.heat-cell.heat-2,.overview-heat-legend .heat-2{background:#7fd3c5}
+.heat-cell.heat-3,.overview-heat-legend .heat-3{background:#2fb39c}
+.heat-cell.heat-4,.overview-heat-legend .heat-4{background:#006994}
+
+/* 7) 彩虹渐变滚动条 */
+html{scrollbar-width:thin;scrollbar-color:#9b59b6 #eef4f0}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:#eef4f0}
+::-webkit-scrollbar-thumb{
+  background:linear-gradient(180deg,#ff6b6b,#ffd93d,#06d6a0,#006994,#9b59b6);
+  border-radius:12px;border:2px solid #eef4f0;
+}
+::-webkit-scrollbar-thumb:hover{filter:brightness(1.08)}
+
+/* 8) 选中文字黄色高亮 */
+::selection{background:#ffd93d;color:#243b2c}
+::-moz-selection{background:#ffd93d;color:#243b2c}
+
+/* 手机端：彩虹条收细，卡片 hover 关闭（触屏无 hover），避免误触放大 */
+@media(max-width:540px){
+  html::before{height:4px}
+  .event-card:hover,.attraction-card:hover,.suggestion-card:hover,.route-option:hover{transform:none;box-shadow:var(--shadow)}
+}

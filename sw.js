@@ -1,4 +1,4 @@
-const CACHE = 'xiamen-radar-shell-v10';
+const CACHE = 'xiamen-radar-shell-v11';
 const SCOPE = self.registration.scope;
 const SHELL = ['', 'styles.css', 'app.js', 'icon.svg', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest', 'ZCOOLKuaiLe-Regular.ttf'].map(function (p) { return SCOPE + p; });
 
