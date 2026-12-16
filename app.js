@@ -703,9 +703,15 @@
   async function loadEvents({quiet=false}={}) {
     if(location.protocol==='file:'&&window.__RADAR_SNAPSHOT__){const S=window.__RADAR_SNAPSHOT__;state.events=(S.events||[]).filter(validEvent);state.meta=S.meta||{};state.loading=false;state.error='';state.refreshing=false;refreshFavoriteSnapshots();render();return;}
     const number=++requestNumber;if(!quiet){state.loading=true;render();}
-    try {const response=await fetch('./data/events.json',{cache:'no-store',signal:AbortSignal.timeout(20000)});if(!response.ok)throw new Error(`数据文件读取失败（${response.status}）`);const payload=await response.json();if(number!==requestNumber)return;if(!Array.isArray(payload.events))throw new Error('活动数据格式暂时不正确');state.events=payload.events.filter(validEvent);state.meta=payload.meta||{};state.refreshing=Boolean(state.meta.refreshing);state.error='';refreshFavoriteSnapshots();}
-    catch(error){if(number!==requestNumber)return;state.error=error.name==='TimeoutError'?'连接用时较长，请稍后重试。':error.message||'请稍后重试。';}
-    finally{if(number===requestNumber){state.loading=false;render();}}
+    const paths=['./data/events.json','./events.json'];let payload=null,lastError=null;
+    for(const path of paths){
+      try{const response=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(10000)});if(!response.ok)throw new Error(`数据文件读取失败（${response.status}）`);const data=await response.json();if(!Array.isArray(data.events))throw new Error('活动数据格式暂时不正确');payload=data;break;}
+      catch(error){lastError=error;}
+    }
+    if(number!==requestNumber)return;
+    if(payload){state.events=payload.events.filter(validEvent);state.meta=payload.meta||{};state.refreshing=Boolean(state.meta.refreshing);state.error='';refreshFavoriteSnapshots();}
+    else{state.error=lastError&&lastError.name==='TimeoutError'?'连接用时较长，请稍后重试。':(lastError&&lastError.message)||'请稍后重试。';}
+    state.loading=false;render();
     if(state.meta.refreshing&&!refreshTimer)pollRefresh();
   }
   async function loadAttractions() {
