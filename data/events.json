@@ -3522,7 +3522,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-17T06:37:19.667Z",
+      "updatedAt": "2026-12-17T12:31:02.405Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -3544,7 +3544,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-17T06:37:19.667Z",
+      "updatedAt": "2026-12-17T12:31:02.405Z",
       "posterUrl": "",
       "sourceDateText": "12月12日 19:00-22:15",
       "dateNote": "",
@@ -3741,12 +3741,60 @@
       "sourceDateText": "12月31日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38237842",
+      "title": "【厦门站】12月31日《聆听2027》中外经典爱情音乐主题音乐会",
+      "category": "culture",
+      "start": "2026-12-31T12:00:00+08:00",
+      "end": "2026-12-31T12:00:00+08:00",
+      "address": "【厦门站】12月31日《聆听2027》中外经典爱情音乐主题音乐会 时间： 12月31日 周四 19:30-21:00 地点： 思明区\n            厦门歌舞剧院 公园西路12号 费用： 120.00元起 发起： 猫眼演出 0人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "【厦门站】12月31日《聆听2027》中外经典爱情音乐主题音乐会。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38237842/",
+      "bookingUrl": "https://www.douban.com/event/38237842/",
+      "updatedAt": "2026-12-17T12:30:39.879Z",
+      "posterUrl": "",
+      "sourceDateText": "12月31日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
+    },
+    {
+      "id": "douban-38237858",
+      "title": "街头玩家&BLOCKECHO圣诞特别企划--厦门站",
+      "category": "culture",
+      "start": "2026-12-25T12:00:00+08:00",
+      "end": "2026-12-25T12:00:00+08:00",
+      "address": "街头玩家&BLOCKECHO圣诞特别企划--厦门站 时间： 12月25日 周五 20:00-21:30 地点： 思明区\n            福馆Full House 吕岭路1599号宝龙一城1号楼L1层001... 费用： 8.0元起 发起： 猫眼演出 0人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "街头玩家&BLOCKECHO圣诞特别企划--厦门站。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38237858/",
+      "bookingUrl": "https://www.douban.com/event/38237858/",
+      "updatedAt": "2026-12-17T12:30:39.880Z",
+      "posterUrl": "",
+      "sourceDateText": "12月25日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-17T06:37:19.667Z",
-    "lastSuccessAt": "2026-12-17T06:37:19.667Z",
-    "lastAttemptAt": "2026-12-17T06:37:19.667Z",
+    "collectedAt": "2026-12-17T12:31:02.406Z",
+    "lastSuccessAt": "2026-12-17T12:31:02.406Z",
+    "lastAttemptAt": "2026-12-17T12:31:02.406Z",
     "windowStart": "2026-12-17T00:00:00+08:00",
     "windowEnd": "2027-02-15T23:59:59+08:00",
     "sources": [
@@ -3754,9 +3802,9 @@
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 432,
-        "message": "读取列表页发现 432 条链接，新增 2 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-17T06:37:19.533Z",
-        "detailParsed": 2,
+        "message": "读取列表页发现 432 条链接，新增 4 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-17T12:31:02.199Z",
+        "detailParsed": 4,
         "detailSkipped": 0
       },
       {
@@ -3764,7 +3812,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 0 条，更新 2 条。",
-        "checkedAt": "2026-12-17T06:37:19.667Z"
+        "checkedAt": "2026-12-17T12:31:02.405Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -3782,7 +3830,7 @@
       }
     ],
     "refreshing": false,
-    "total": 142,
+    "total": 144,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
