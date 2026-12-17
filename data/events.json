@@ -209,28 +209,6 @@
       "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
-      "id": "culture-f2a295999b642a05",
-      "title": "厦门经济特区建设45周年美术作品展",
-      "category": "exhibition",
-      "start": "2026-10-14T00:00:00+08:00",
-      "end": "2026-12-10T23:59:59+08:00",
-      "venue": "展出地点待确认",
-      "address": "本条原文未列出展出地点，请查看主办方最新说明",
-      "district": "区域待确认",
-      "priceMin": null,
-      "priceText": "来源未说明",
-      "summary": "厦门经济特区建设45周年美术作品展。来源已给出展览起止日期；开放时段、费用和地点以主办方最新公告为准。",
-      "tags": [
-        "展览",
-        "官方来源"
-      ],
-      "sourceName": "厦门市文化馆·近期展览",
-      "sourceUrl": "http://www.xmwhg.com.cn/jqzl/202610/t20261012_85292.htm",
-      "bookingUrl": "http://www.xmwhg.com.cn/jqzl/202610/t20261012_85292.htm",
-      "updatedAt": "2026-12-05T08:04:09.275Z",
-      "dateNote": "日期为展期范围，开放日、具体时段与地点请向主办方确认。"
-    },
-    {
       "id": "douban-38098987",
       "title": "厦门承汉武道馆开放日",
       "category": "culture",
@@ -736,33 +714,6 @@
       "sourceDateText": "12月08日 周二 19:30 ~ 12月30日 周三 21:00",
       "dateNote": "来源展示的是活动日期区间，不能据此认定每天均有场次；请在原始页面核对具体场次。",
       "detailType": ""
-    },
-    {
-      "id": "douban-38144542",
-      "title": "沼泽「时间已回到这地方」新专巡演2026-2027 厦门站",
-      "category": "theatre",
-      "start": "2026-12-10T20:00:00+08:00",
-      "end": "2026-12-10T22:00:00+08:00",
-      "address": "厦门 思明区 RealLive And Books 湖滨中路26号禾祥鑫天地B1层B115室",
-      "district": "思明区",
-      "venue": "RealLive And Books",
-      "priceMin": 150,
-      "priceText": "150.0元",
-      "summary": "沼泽「时间已回到这地方」新专巡演2026-2027 厦门站。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "话剧戏剧",
-        "戏剧-话剧",
-        "思明区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38144542/",
-      "bookingUrl": "https://www.douban.com/event/38144542/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img9.doubanio.com/pview/event_poster/median/public/4ea6a61bcf92986.jpg",
-      "sourceDateText": "12月10日 周四 20:00-22:00",
-      "dateNote": "",
-      "detailType": "戏剧-话剧",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
       "id": "douban-38101291",
@@ -3522,7 +3473,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-17T12:31:02.405Z",
+      "updatedAt": "2026-12-17T18:26:54.601Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -3544,7 +3495,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-17T12:31:02.405Z",
+      "updatedAt": "2026-12-17T18:26:54.601Z",
       "posterUrl": "",
       "sourceDateText": "12月12日 19:00-22:15",
       "dateNote": "",
@@ -3789,22 +3740,46 @@
       "sourceDateText": "12月25日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38229264",
+      "title": "树洞回响一一厦门吉岛合唱团2027闽南专场音乐会",
+      "category": "culture",
+      "start": "2027-01-29T12:00:00+08:00",
+      "end": "2027-01-29T12:00:00+08:00",
+      "address": "树洞回响一一厦门吉岛合唱团2027闽南专场音乐会 2027年01月29日 20:00-22:00 ¥ 100.0",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "树洞回响一一厦门吉岛合唱团2027闽南专场音乐会。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38229264/?icn=list-shopitem",
+      "bookingUrl": "https://www.douban.com/event/38229264/?icn=list-shopitem",
+      "updatedAt": "2026-12-17T18:26:39.044Z",
+      "posterUrl": "",
+      "sourceDateText": "01月29日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-17T12:31:02.406Z",
-    "lastSuccessAt": "2026-12-17T12:31:02.406Z",
-    "lastAttemptAt": "2026-12-17T12:31:02.406Z",
-    "windowStart": "2026-12-17T00:00:00+08:00",
-    "windowEnd": "2027-02-15T23:59:59+08:00",
+    "collectedAt": "2026-12-17T18:26:54.601Z",
+    "lastSuccessAt": "2026-12-17T18:26:54.601Z",
+    "lastAttemptAt": "2026-12-17T18:26:54.601Z",
+    "windowStart": "2026-12-18T00:00:00+08:00",
+    "windowEnd": "2027-02-16T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 432,
-        "message": "读取列表页发现 432 条链接，新增 4 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-17T12:31:02.199Z",
-        "detailParsed": 4,
+        "message": "读取列表页发现 432 条链接，新增 3 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-17T18:26:54.513Z",
+        "detailParsed": 3,
         "detailSkipped": 0
       },
       {
@@ -3812,7 +3787,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 0 条，更新 2 条。",
-        "checkedAt": "2026-12-17T12:31:02.405Z"
+        "checkedAt": "2026-12-17T18:26:54.601Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -3830,7 +3805,7 @@
       }
     ],
     "refreshing": false,
-    "total": 144,
+    "total": 143,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
