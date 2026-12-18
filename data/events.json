@@ -3473,7 +3473,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-18T00:30:44.633Z",
+      "updatedAt": "2026-12-18T06:32:56.278Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -3495,7 +3495,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-18T00:30:44.633Z",
+      "updatedAt": "2026-12-18T06:32:56.278Z",
       "posterUrl": "",
       "sourceDateText": "12月12日 19:00-22:15",
       "dateNote": "",
@@ -3764,12 +3764,60 @@
       "sourceDateText": "01月29日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38238617",
+      "title": "【白日梦想家】",
+      "category": "culture",
+      "start": "2027-01-16T12:00:00+08:00",
+      "end": "2027-01-16T12:00:00+08:00",
+      "address": "【白日梦想家】 时间： 2027年01月16日 周六 15:30-19:30 地点： 思明区\n            厦门开心麻花人民剧场 中山路217号3层-6层 费用： 80.0元 发起： 猫眼演出 0人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "【白日梦想家】。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38238617/",
+      "bookingUrl": "https://www.douban.com/event/38238617/",
+      "updatedAt": "2026-12-18T06:32:36.341Z",
+      "posterUrl": "",
+      "sourceDateText": "01月16日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
+    },
+    {
+      "id": "douban-38238620",
+      "title": "曲脉留芳——歌仔戏传统曲牌音乐会",
+      "category": "culture",
+      "start": "2027-01-15T12:00:00+08:00",
+      "end": "2027-01-15T12:00:00+08:00",
+      "address": "曲脉留芳——歌仔戏传统曲牌音乐会 时间： 2027年01月15日 周五 19:30-19:30 地点： 思明区\n            厦门开心麻花人民剧场 中山路217号3层-6层 费用： 80.0元 发起： 猫眼演出 0人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "曲脉留芳——歌仔戏传统曲牌音乐会。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38238620/",
+      "bookingUrl": "https://www.douban.com/event/38238620/",
+      "updatedAt": "2026-12-18T06:32:36.342Z",
+      "posterUrl": "",
+      "sourceDateText": "01月15日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-18T00:30:44.633Z",
-    "lastSuccessAt": "2026-12-18T00:30:44.633Z",
-    "lastAttemptAt": "2026-12-18T00:30:44.633Z",
+    "collectedAt": "2026-12-18T06:32:56.278Z",
+    "lastSuccessAt": "2026-12-18T06:32:56.278Z",
+    "lastAttemptAt": "2026-12-18T06:32:56.278Z",
     "windowStart": "2026-12-18T00:00:00+08:00",
     "windowEnd": "2027-02-16T23:59:59+08:00",
     "sources": [
@@ -3777,9 +3825,9 @@
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 432,
-        "message": "读取列表页发现 432 条链接，新增 2 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-18T00:30:44.557Z",
-        "detailParsed": 2,
+        "message": "读取列表页发现 432 条链接，新增 4 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-18T06:32:56.173Z",
+        "detailParsed": 4,
         "detailSkipped": 0
       },
       {
@@ -3787,7 +3835,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 0 条，更新 2 条。",
-        "checkedAt": "2026-12-18T00:30:44.633Z"
+        "checkedAt": "2026-12-18T06:32:56.278Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -3805,7 +3853,7 @@
       }
     ],
     "refreshing": false,
-    "total": 143,
+    "total": 145,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
