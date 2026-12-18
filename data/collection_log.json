@@ -1,13 +1,13 @@
 {
-  "runAt": "2026-12-18T12:33:53.549Z",
-  "total": 145,
+  "runAt": "2026-12-18T18:30:02.753Z",
+  "total": 142,
   "douban": {
     "name": "豆瓣同城·厦门",
-    "status": "partial",
-    "count": 0,
-    "message": "读取列表页发现 0 条链接，新增 0 条；详情字段待人工核对。；第 1 页返回 403，可能被限流",
-    "checkedAt": "2026-12-18T12:33:53.236Z",
-    "detailParsed": 0,
+    "status": "ok",
+    "count": 432,
+    "message": "读取列表页发现 432 条链接，新增 2 条；详情字段待人工核对。",
+    "checkedAt": "2026-12-18T18:30:02.689Z",
+    "detailParsed": 2,
     "detailSkipped": 0
   },
   "manual": {
@@ -15,6 +15,6 @@
     "status": "ok",
     "count": 2,
     "message": "读取补录表：新增 0 条，更新 2 条。",
-    "checkedAt": "2026-12-18T12:33:53.547Z"
+    "checkedAt": "2026-12-18T18:30:02.751Z"
   }
 }

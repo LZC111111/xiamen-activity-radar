@@ -743,60 +743,6 @@
       "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
-      "id": "douban-38162006",
-      "title": "2026年12月11日 行歌如浪——长笛与马林巴专场音乐会",
-      "category": "music",
-      "start": "2026-12-11T19:30:00+08:00",
-      "end": "2026-12-11T21:30:00+08:00",
-      "address": "厦门 思明区 闽南大戏院 会展北片区横三路(国际会议中心酒店北侧)",
-      "district": "思明区",
-      "venue": "闽南大戏院",
-      "priceMin": 80,
-      "priceText": "80.0元",
-      "summary": "2026年12月11日 行歌如浪——长笛与马林巴专场音乐会。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "音乐会",
-        "音乐-音乐会",
-        "思明区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38162006/",
-      "bookingUrl": "https://www.douban.com/event/38162006/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/99de2a14b859caf.jpg",
-      "sourceDateText": "12月11日 周五 19:30-21:30",
-      "dateNote": "",
-      "detailType": "音乐-音乐会",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
-      "id": "douban-38192488",
-      "title": "吴垚滔「枯荣」巡演--厦门站",
-      "category": "theatre",
-      "start": "2026-12-11T19:30:00+08:00",
-      "end": "2026-12-11T21:00:00+08:00",
-      "address": "厦门 湖里区 Ovogo旺来现场 湖里街道华昌路132号",
-      "district": "湖里区",
-      "venue": "Ovogo旺来现场",
-      "priceMin": 299,
-      "priceText": "299.0元起",
-      "summary": "吴垚滔「枯荣」巡演--厦门站。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "话剧戏剧",
-        "戏剧-话剧",
-        "湖里区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38192488/",
-      "bookingUrl": "https://www.douban.com/event/38192488/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/d2a6b94b45511c3.jpg",
-      "sourceDateText": "12月11日 周五 19:30-21:00",
-      "dateNote": "",
-      "detailType": "戏剧-话剧",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
       "id": "douban-37976797",
       "title": "舞蹈诗剧《只此青绿》--舞绘《千里江山图》",
       "category": "theatre",
@@ -875,33 +821,6 @@
       "sourceDateText": "12月11日 周五 20:00 ~ 12月31日 周四 21:30",
       "dateNote": "来源展示的是活动日期区间，不能据此认定每天均有场次；请在原始页面核对具体场次。",
       "detailType": ""
-    },
-    {
-      "id": "douban-38151328",
-      "title": "The Cheers Cheers 「Clove·2026 Tour」厦门站",
-      "category": "theatre",
-      "start": "2026-12-11T20:30:00+08:00",
-      "end": "2026-12-11T21:30:00+08:00",
-      "address": "厦门 思明区 RealLive And Books 湖滨中路26号禾祥鑫天地B1层B115室",
-      "district": "思明区",
-      "venue": "RealLive And Books",
-      "priceMin": 120,
-      "priceText": "120.0元",
-      "summary": "The Cheers Cheers 「Clove·2026 Tour」厦门站。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "话剧戏剧",
-        "戏剧-话剧",
-        "思明区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38151328/",
-      "bookingUrl": "https://www.douban.com/event/38151328/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/51c30942c52f929.jpg",
-      "sourceDateText": "12月11日 周五 20:30-21:30",
-      "dateNote": "",
-      "detailType": "戏剧-话剧",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
       "id": "douban-38134041",
@@ -3473,7 +3392,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-18T12:33:53.547Z",
+      "updatedAt": "2026-12-18T18:30:02.751Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -3495,7 +3414,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-18T12:33:53.547Z",
+      "updatedAt": "2026-12-18T18:30:02.751Z",
       "posterUrl": "",
       "sourceDateText": "12月12日 19:00-22:15",
       "dateNote": "",
@@ -3815,19 +3734,19 @@
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-18T12:33:53.547Z",
-    "lastSuccessAt": "2026-12-18T12:33:53.547Z",
-    "lastAttemptAt": "2026-12-18T12:33:53.547Z",
-    "windowStart": "2026-12-18T00:00:00+08:00",
-    "windowEnd": "2027-02-16T23:59:59+08:00",
+    "collectedAt": "2026-12-18T18:30:02.751Z",
+    "lastSuccessAt": "2026-12-18T18:30:02.751Z",
+    "lastAttemptAt": "2026-12-18T18:30:02.751Z",
+    "windowStart": "2026-12-19T00:00:00+08:00",
+    "windowEnd": "2027-02-17T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
-        "status": "partial",
-        "count": 0,
-        "message": "读取列表页发现 0 条链接，新增 0 条；详情字段待人工核对。；第 1 页返回 403，可能被限流",
-        "checkedAt": "2026-12-18T12:33:53.236Z",
-        "detailParsed": 0,
+        "status": "ok",
+        "count": 432,
+        "message": "读取列表页发现 432 条链接，新增 2 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-18T18:30:02.689Z",
+        "detailParsed": 2,
         "detailSkipped": 0
       },
       {
@@ -3835,7 +3754,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 0 条，更新 2 条。",
-        "checkedAt": "2026-12-18T12:33:53.547Z"
+        "checkedAt": "2026-12-18T18:30:02.751Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -3853,7 +3772,7 @@
       }
     ],
     "refreshing": false,
-    "total": 145,
+    "total": 142,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
