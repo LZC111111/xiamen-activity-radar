@@ -877,33 +877,6 @@
       "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
-      "id": "douban-38102806",
-      "title": "芭蕾舞剧《天鹅湖》",
-      "category": "theatre",
-      "start": "2026-12-15T20:00:00+08:00",
-      "end": "2026-12-15T22:00:00+08:00",
-      "address": "厦门 集美区 嘉庚剧院 杏林湾路368号",
-      "district": "集美区",
-      "venue": "嘉庚剧院",
-      "priceMin": 80,
-      "priceText": "80.0元起",
-      "summary": "芭蕾舞剧《天鹅湖》。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "话剧戏剧",
-        "戏剧-舞剧",
-        "集美区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38102806/",
-      "bookingUrl": "https://www.douban.com/event/38102806/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/b9b8845f80259b0.jpg",
-      "sourceDateText": "12月15日 周二 20:00-22:00",
-      "dateNote": "",
-      "detailType": "戏剧-舞剧",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
       "id": "douban-38102812",
       "title": "芭蕾舞剧《胡桃夹子》",
       "category": "theatre",
@@ -2992,7 +2965,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-22T12:37:34.354Z",
+      "updatedAt": "2026-12-22T18:32:23.482Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -3216,19 +3189,19 @@
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-22T12:37:34.355Z",
-    "lastSuccessAt": "2026-12-22T12:37:34.355Z",
-    "lastAttemptAt": "2026-12-22T12:37:34.355Z",
-    "windowStart": "2026-12-22T00:00:00+08:00",
-    "windowEnd": "2027-02-20T23:59:59+08:00",
+    "collectedAt": "2026-12-22T18:32:23.482Z",
+    "lastSuccessAt": "2026-12-22T18:32:23.482Z",
+    "lastAttemptAt": "2026-12-22T18:32:23.482Z",
+    "windowStart": "2026-12-23T00:00:00+08:00",
+    "windowEnd": "2027-02-21T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 432,
-        "message": "读取列表页发现 432 条链接，新增 3 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-22T12:37:34.211Z",
-        "detailParsed": 3,
+        "message": "读取列表页发现 432 条链接，新增 2 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-22T18:32:23.324Z",
+        "detailParsed": 2,
         "detailSkipped": 0
       },
       {
@@ -3236,7 +3209,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 1 条，更新 1 条。",
-        "checkedAt": "2026-12-22T12:37:34.354Z"
+        "checkedAt": "2026-12-22T18:32:23.482Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -3254,7 +3227,7 @@
       }
     ],
     "refreshing": false,
-    "total": 122,
+    "total": 121,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
