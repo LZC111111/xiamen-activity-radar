@@ -2992,7 +2992,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-22T06:42:50.417Z",
+      "updatedAt": "2026-12-22T12:37:34.354Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -3189,12 +3189,36 @@
       "sourceDateText": "01月15日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38231460",
+      "title": "（惠民场）—厦门歌舞剧院歌剧团专场音乐会《万象新声》",
+      "category": "culture",
+      "start": "2026-12-22T12:00:00+08:00",
+      "end": "2026-12-22T12:00:00+08:00",
+      "address": "（惠民场）—厦门歌舞剧院歌剧团专场音乐会《万象新声》 12月22日 19:30-22:00 ¥ 30.00",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "（惠民场）—厦门歌舞剧院歌剧团专场音乐会《万象新声》。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38231460/?icn=list-shopitem",
+      "bookingUrl": "https://www.douban.com/event/38231460/?icn=list-shopitem",
+      "updatedAt": "2026-12-22T12:37:11.154Z",
+      "posterUrl": "",
+      "sourceDateText": "12月22日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-22T06:42:50.417Z",
-    "lastSuccessAt": "2026-12-22T06:42:50.417Z",
-    "lastAttemptAt": "2026-12-22T06:42:50.417Z",
+    "collectedAt": "2026-12-22T12:37:34.355Z",
+    "lastSuccessAt": "2026-12-22T12:37:34.355Z",
+    "lastAttemptAt": "2026-12-22T12:37:34.355Z",
     "windowStart": "2026-12-22T00:00:00+08:00",
     "windowEnd": "2027-02-20T23:59:59+08:00",
     "sources": [
@@ -3202,9 +3226,9 @@
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 432,
-        "message": "读取列表页发现 432 条链接，新增 2 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-22T06:42:50.344Z",
-        "detailParsed": 2,
+        "message": "读取列表页发现 432 条链接，新增 3 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-22T12:37:34.211Z",
+        "detailParsed": 3,
         "detailSkipped": 0
       },
       {
@@ -3212,7 +3236,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 1 条，更新 1 条。",
-        "checkedAt": "2026-12-22T06:42:50.417Z"
+        "checkedAt": "2026-12-22T12:37:34.354Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -3230,7 +3254,7 @@
       }
     ],
     "refreshing": false,
-    "total": 121,
+    "total": 122,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
