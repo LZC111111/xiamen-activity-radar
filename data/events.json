@@ -77,33 +77,6 @@
       "detailType": ""
     },
     {
-      "id": "douban-38064658",
-      "title": "进化论·先进职场人和创业者成长社交赋能平台， get高质量社交！",
-      "category": "culture",
-      "start": "2026-09-19T14:00:00+08:00",
-      "end": "2026-12-16T17:00:00+08:00",
-      "address": "厦门 思明区 厦门国际金融中心",
-      "district": "思明区",
-      "venue": "厦门国际金融中心",
-      "priceMin": 59,
-      "priceText": "59元(单人单场起)",
-      "summary": "进化论·先进职场人和创业者成长社交赋能平台， get高质量社交！。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "文化活动",
-        "聚会-交友",
-        "思明区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38064658/",
-      "bookingUrl": "https://www.douban.com/event/38064658/",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img2.doubanio.com/pview/event_poster/median/public/11dd62fdcdd1e21.jpg",
-      "sourceDateText": "2026年09月19日 ~ 2026年12月16日 每周六,日,三 14:00 - 17:00",
-      "dateNote": "来源展示的是活动日期区间，不能据此认定每天均有场次；请在原始页面核对具体场次。",
-      "detailType": "聚会-交友",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
       "id": "douban-38068615",
       "title": "「2026版」中国国家地理·探索 极致发现科学艺术影像展",
       "category": "exhibition",
@@ -874,33 +847,6 @@
       "sourceDateText": "12月13日 周日 16:00 ~ 12月26日 周六 17:30",
       "dateNote": "来源展示的是活动日期区间，不能据此认定每天均有场次；请在原始页面核对具体场次。",
       "detailType": "亲子",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
-      "id": "douban-38102812",
-      "title": "芭蕾舞剧《胡桃夹子》",
-      "category": "theatre",
-      "start": "2026-12-16T20:00:00+08:00",
-      "end": "2026-12-16T22:00:00+08:00",
-      "address": "厦门 集美区 嘉庚剧院 杏林湾路368号",
-      "district": "集美区",
-      "venue": "嘉庚剧院",
-      "priceMin": 80,
-      "priceText": "80.0元起",
-      "summary": "芭蕾舞剧《胡桃夹子》。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "话剧戏剧",
-        "戏剧-舞剧",
-        "集美区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38102812/",
-      "bookingUrl": "https://www.douban.com/event/38102812/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img9.doubanio.com/pview/event_poster/median/public/9785e9c17c51c64.jpg",
-      "sourceDateText": "12月16日 周三 20:00-22:00",
-      "dateNote": "",
-      "detailType": "戏剧-舞剧",
       "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
@@ -2965,7 +2911,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-23T12:37:51.308Z",
+      "updatedAt": "2026-12-23T18:33:14.107Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -3189,18 +3135,18 @@
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-23T12:37:51.308Z",
-    "lastSuccessAt": "2026-12-23T12:37:51.308Z",
-    "lastAttemptAt": "2026-12-23T12:37:51.308Z",
-    "windowStart": "2026-12-23T00:00:00+08:00",
-    "windowEnd": "2027-02-21T23:59:59+08:00",
+    "collectedAt": "2026-12-23T18:33:14.107Z",
+    "lastSuccessAt": "2026-12-23T18:33:14.107Z",
+    "lastAttemptAt": "2026-12-23T18:33:14.107Z",
+    "windowStart": "2026-12-24T00:00:00+08:00",
+    "windowEnd": "2027-02-22T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 432,
         "message": "读取列表页发现 432 条链接，新增 2 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-23T12:37:51.133Z",
+        "checkedAt": "2026-12-23T18:33:14.021Z",
         "detailParsed": 2,
         "detailSkipped": 0
       },
@@ -3209,7 +3155,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 1 条，更新 1 条。",
-        "checkedAt": "2026-12-23T12:37:51.308Z"
+        "checkedAt": "2026-12-23T18:33:14.107Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -3227,7 +3173,7 @@
       }
     ],
     "refreshing": false,
-    "total": 121,
+    "total": 119,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
