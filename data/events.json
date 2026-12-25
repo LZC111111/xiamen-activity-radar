@@ -2911,7 +2911,7 @@
       "sourceName": "福建文旅生活指南·12月篇 / 厦门市文旅局演艺资讯",
       "sourceUrl": "https://fjnews.fjsen.com/2026-12/01/content_32292320.htm",
       "bookingUrl": "纷玩岛/大麦/猫眼/爱稻草票务/壹票达",
-      "updatedAt": "2026-12-25T00:32:10.594Z",
+      "updatedAt": "2026-12-25T06:47:05.316Z",
       "posterUrl": "",
       "sourceDateText": "12月19-20日 19:00-22:15",
       "dateNote": "",
@@ -3180,12 +3180,36 @@
       "sourceDateText": "12月25日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38236254",
+      "title": "来疯喜剧｜「喜单卡司」鑫博单口喜剧专场内测《爱的最高级》脱口秀 1月15日@SM三期",
+      "category": "culture",
+      "start": "2027-01-15T12:00:00+08:00",
+      "end": "2027-01-15T12:00:00+08:00",
+      "address": "来疯喜剧｜「喜单卡司」鑫博单口喜剧专场内测《爱的最高级》脱口秀 1月15日@SM三期 2027年01月15日 19:30-21:00 ¥ 150.0",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "来疯喜剧｜「喜单卡司」鑫博单口喜剧专场内测《爱的最高级》脱口秀 1月15日@SM三期。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38236254/?icn=list-shopitem",
+      "bookingUrl": "https://www.douban.com/event/38236254/?icn=list-shopitem",
+      "updatedAt": "2026-12-25T06:46:49.938Z",
+      "posterUrl": "",
+      "sourceDateText": "1月15日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-25T00:32:10.594Z",
-    "lastSuccessAt": "2026-12-25T00:32:10.594Z",
-    "lastAttemptAt": "2026-12-25T00:32:10.594Z",
+    "collectedAt": "2026-12-25T06:47:05.316Z",
+    "lastSuccessAt": "2026-12-25T06:47:05.316Z",
+    "lastAttemptAt": "2026-12-25T06:47:05.316Z",
     "windowStart": "2026-12-25T00:00:00+08:00",
     "windowEnd": "2027-02-23T23:59:59+08:00",
     "sources": [
@@ -3193,9 +3217,9 @@
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 432,
-        "message": "读取列表页发现 432 条链接，新增 2 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-25T00:32:10.517Z",
-        "detailParsed": 2,
+        "message": "读取列表页发现 432 条链接，新增 4 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-25T06:47:05.200Z",
+        "detailParsed": 4,
         "detailSkipped": 0
       },
       {
@@ -3203,7 +3227,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 1 条，更新 1 条。",
-        "checkedAt": "2026-12-25T00:32:10.594Z"
+        "checkedAt": "2026-12-25T06:47:05.316Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -3221,7 +3245,7 @@
       }
     ],
     "refreshing": false,
-    "total": 121,
+    "total": 122,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
