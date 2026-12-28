@@ -2616,12 +2616,36 @@
       "sourceDateText": "12月31日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38249799",
+      "title": "沙龙10 | 烟花篝火跨年",
+      "category": "culture",
+      "start": "2026-12-31T12:00:00+08:00",
+      "end": "2026-12-31T12:00:00+08:00",
+      "address": "沙龙10 | 烟花篝火跨年 时间： 12月31日 周四 20:00-23:30 ... 地点： 同安区\n            哇呜小院民宿(厦门1号店) 费用： 118.0元(人均) 发起： 院长@哇呜晓院 1人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "沙龙10 | 烟花篝火跨年。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38249799/",
+      "bookingUrl": "https://www.douban.com/event/38249799/",
+      "updatedAt": "2026-12-28T06:56:01.863Z",
+      "posterUrl": "",
+      "sourceDateText": "12月31日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-28T00:32:32.960Z",
-    "lastSuccessAt": "2026-12-28T00:32:32.960Z",
-    "lastAttemptAt": "2026-12-28T00:32:32.960Z",
+    "collectedAt": "2026-12-28T06:56:20.105Z",
+    "lastSuccessAt": "2026-12-28T06:56:20.105Z",
+    "lastAttemptAt": "2026-12-28T06:56:20.105Z",
     "windowStart": "2026-12-28T00:00:00+08:00",
     "windowEnd": "2027-02-26T23:59:59+08:00",
     "sources": [
@@ -2630,7 +2654,7 @@
         "status": "ok",
         "count": 432,
         "message": "读取列表页发现 432 条链接，新增 4 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-28T00:32:32.860Z",
+        "checkedAt": "2026-12-28T06:56:19.928Z",
         "detailParsed": 4,
         "detailSkipped": 0
       },
@@ -2639,7 +2663,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-28T00:32:32.960Z"
+        "checkedAt": "2026-12-28T06:56:20.105Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -2657,7 +2681,7 @@
       }
     ],
     "refreshing": false,
-    "total": 100,
+    "total": 101,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
