@@ -2592,30 +2592,54 @@
       "sourceDateText": "12月25日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-36771615",
+      "title": "【跨年】帽子戏法-即兴魔术喜剧《魔幻综艺秀》月度限定@何牧军作品【古地石专场】",
+      "category": "culture",
+      "start": "2026-12-31T12:00:00+08:00",
+      "end": "2026-12-31T12:00:00+08:00",
+      "address": "【跨年】帽子戏法-即兴魔术喜剧《魔幻综艺秀》月度限定@何牧军作品【古地石专场】 时间： 12月31日 周四 22:30 ~ 2027年01月09日 周六 21:30 地点： 思明区\n            帽子新空间剧场(帽子戏法·古地石店) 金山街道金边... 费用： 98.00元起 发起： 猫眼演出 1人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "【跨年】帽子戏法-即兴魔术喜剧《魔幻综艺秀》月度限定@何牧军作品【古地石专场】。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/36771615/",
+      "bookingUrl": "https://www.douban.com/event/36771615/",
+      "updatedAt": "2026-12-28T00:32:15.386Z",
+      "posterUrl": "",
+      "sourceDateText": "12月31日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-27T18:25:30.216Z",
-    "lastSuccessAt": "2026-12-27T18:25:30.216Z",
-    "lastAttemptAt": "2026-12-27T18:25:30.216Z",
+    "collectedAt": "2026-12-28T00:32:32.960Z",
+    "lastSuccessAt": "2026-12-28T00:32:32.960Z",
+    "lastAttemptAt": "2026-12-28T00:32:32.960Z",
     "windowStart": "2026-12-28T00:00:00+08:00",
     "windowEnd": "2027-02-26T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
-        "count": 400,
-        "message": "读取列表页发现 400 条链接，新增 3 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-27T18:25:30.116Z",
-        "detailParsed": 3,
+        "count": 432,
+        "message": "读取列表页发现 432 条链接，新增 4 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-28T00:32:32.860Z",
+        "detailParsed": 4,
         "detailSkipped": 0
       },
       {
         "name": "人工补录·演唱会",
         "status": "ok",
         "count": 2,
-        "message": "读取补录表：新增 1 条，更新 1 条。",
-        "checkedAt": "2026-12-27T18:25:30.216Z"
+        "message": "读取补录表：新增 2 条，更新 0 条。",
+        "checkedAt": "2026-12-28T00:32:32.960Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -2633,7 +2657,7 @@
       }
     ],
     "refreshing": false,
-    "total": 99,
+    "total": 100,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
