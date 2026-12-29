@@ -903,33 +903,6 @@
       "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
-      "id": "douban-38164527",
-      "title": "星际远征BOSS之夜-电影游戏交响音乐会",
-      "category": "music",
-      "start": "2026-12-22T20:00:00+08:00",
-      "end": "2026-12-22T22:00:00+08:00",
-      "address": "厦门 集美区 嘉庚剧院 杏林湾路368号",
-      "district": "集美区",
-      "venue": "嘉庚剧院",
-      "priceMin": 180,
-      "priceText": "180.0元起",
-      "summary": "星际远征BOSS之夜-电影游戏交响音乐会。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "音乐会",
-        "音乐-音乐会",
-        "集美区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38164527/",
-      "bookingUrl": "https://www.douban.com/event/38164527/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/387322026c2c233.jpg",
-      "sourceDateText": "12月22日 周二 20:00-22:00",
-      "dateNote": "",
-      "detailType": "音乐-音乐会",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
       "id": "douban-37940667",
       "title": "2026年12月23日 爱·永恒—理查德·克莱德曼2027新年钢琴音乐会厦门站",
       "category": "music",
@@ -2472,30 +2445,6 @@
       "detailType": ""
     },
     {
-      "id": "douban-38231460",
-      "title": "（惠民场）—厦门歌舞剧院歌剧团专场音乐会《万象新声》",
-      "category": "culture",
-      "start": "2026-12-22T12:00:00+08:00",
-      "end": "2026-12-22T12:00:00+08:00",
-      "address": "（惠民场）—厦门歌舞剧院歌剧团专场音乐会《万象新声》 12月22日 19:30-22:00 ¥ 30.00",
-      "district": "",
-      "venue": "",
-      "priceMin": null,
-      "priceText": "",
-      "summary": "（惠民场）—厦门歌舞剧院歌剧团专场音乐会《万象新声》。时间、费用和入场条件请以原始活动页面为准。",
-      "tags": [
-        "豆瓣同城"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38231460/?icn=list-shopitem",
-      "bookingUrl": "https://www.douban.com/event/38231460/?icn=list-shopitem",
-      "updatedAt": "2026-12-22T12:37:11.154Z",
-      "posterUrl": "",
-      "sourceDateText": "12月22日",
-      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
-      "detailType": ""
-    },
-    {
       "id": "douban-38003730",
       "title": "来疯喜剧｜「圣诞特辑」悬疑即兴喜剧 《凶手就是你》圣诞狼人杀专场--昨晚是个平安夜 12月25日  沉浸推理 爆笑追凶@SM三期",
       "category": "culture",
@@ -2638,21 +2587,45 @@
       "sourceDateText": "12月29日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38213323",
+      "title": "维也纳节日交响乐团新年音乐会",
+      "category": "culture",
+      "start": "2027-01-02T12:00:00+08:00",
+      "end": "2027-01-02T12:00:00+08:00",
+      "address": "维也纳节日交响乐团新年音乐会 2027年01月02日 20:00-22:00 ¥ 100.0",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "维也纳节日交响乐团新年音乐会。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38213323/?icn=list-shopitem",
+      "bookingUrl": "https://www.douban.com/event/38213323/?icn=list-shopitem",
+      "updatedAt": "2026-12-29T18:35:33.691Z",
+      "posterUrl": "",
+      "sourceDateText": "01月02日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-29T12:40:39.394Z",
-    "lastSuccessAt": "2026-12-29T12:40:39.394Z",
-    "lastAttemptAt": "2026-12-29T12:40:39.394Z",
-    "windowStart": "2026-12-29T00:00:00+08:00",
-    "windowEnd": "2027-02-27T23:59:59+08:00",
+    "collectedAt": "2026-12-29T18:35:51.136Z",
+    "lastSuccessAt": "2026-12-29T18:35:51.136Z",
+    "lastAttemptAt": "2026-12-29T18:35:51.136Z",
+    "windowStart": "2026-12-30T00:00:00+08:00",
+    "windowEnd": "2027-02-28T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 416,
         "message": "读取列表页发现 416 条链接，新增 4 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-29T12:40:39.319Z",
+        "checkedAt": "2026-12-29T18:35:51.061Z",
         "detailParsed": 4,
         "detailSkipped": 0
       },
@@ -2661,7 +2634,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-29T12:40:39.394Z"
+        "checkedAt": "2026-12-29T18:35:51.135Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -2679,7 +2652,7 @@
       }
     ],
     "refreshing": false,
-    "total": 101,
+    "total": 100,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
