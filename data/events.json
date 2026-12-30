@@ -2638,19 +2638,19 @@
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-30T06:46:31.016Z",
-    "lastSuccessAt": "2026-12-30T06:46:31.016Z",
-    "lastAttemptAt": "2026-12-30T06:46:31.016Z",
+    "collectedAt": "2026-12-30T12:34:51.565Z",
+    "lastSuccessAt": "2026-12-30T12:34:51.565Z",
+    "lastAttemptAt": "2026-12-30T12:34:51.565Z",
     "windowStart": "2026-12-30T00:00:00+08:00",
     "windowEnd": "2027-02-28T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
-        "count": 448,
-        "message": "读取列表页发现 448 条链接，新增 4 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-30T06:46:30.930Z",
-        "detailParsed": 4,
+        "count": 432,
+        "message": "读取列表页发现 432 条链接，新增 3 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-30T12:34:51.436Z",
+        "detailParsed": 3,
         "detailSkipped": 0
       },
       {
@@ -2658,7 +2658,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-30T06:46:31.016Z"
+        "checkedAt": "2026-12-30T12:34:51.565Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
