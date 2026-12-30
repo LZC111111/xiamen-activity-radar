@@ -903,87 +903,6 @@
       "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
-      "id": "douban-37940667",
-      "title": "2026年12月23日 爱·永恒—理查德·克莱德曼2027新年钢琴音乐会厦门站",
-      "category": "music",
-      "start": "2026-12-23T19:30:00+08:00",
-      "end": "2026-12-23T21:30:00+08:00",
-      "address": "厦门 思明区 闽南大戏院 会展北片区横三路(国际会议中心酒店北侧)",
-      "district": "思明区",
-      "venue": "闽南大戏院",
-      "priceMin": 280,
-      "priceText": "280.0元起",
-      "summary": "2026年12月23日 爱·永恒—理查德·克莱德曼2027新年钢琴音乐会厦门站。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "音乐会",
-        "音乐-音乐会",
-        "思明区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/37940667/",
-      "bookingUrl": "https://www.douban.com/event/37940667/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/08942939c485fb2.jpg",
-      "sourceDateText": "12月23日 周三 19:30-21:30",
-      "dateNote": "",
-      "detailType": "音乐-音乐会",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
-      "id": "douban-38141865",
-      "title": "《汉堡新爱乐交响乐团新年音乐会》",
-      "category": "music",
-      "start": "2026-12-23T20:00:00+08:00",
-      "end": "2026-12-23T22:00:00+08:00",
-      "address": "厦门 集美区 嘉庚剧院 杏林湾路368号",
-      "district": "集美区",
-      "venue": "嘉庚剧院",
-      "priceMin": 100,
-      "priceText": "100.0元起",
-      "summary": "《汉堡新爱乐交响乐团新年音乐会》。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "音乐会",
-        "音乐-音乐会",
-        "集美区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38141865/",
-      "bookingUrl": "https://www.douban.com/event/38141865/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img2.doubanio.com/pview/event_poster/median/public/8f6525d864a506e.jpg",
-      "sourceDateText": "12月23日 周三 20:00-22:00",
-      "dateNote": "",
-      "detailType": "音乐-音乐会",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
-      "id": "douban-38122443",
-      "title": "康士坦的变化球「犬的视线」2026巡演 厦门站",
-      "category": "theatre",
-      "start": "2026-12-23T20:00:00+08:00",
-      "end": "2026-12-23T21:30:00+08:00",
-      "address": "厦门 湖里区 Ovogo旺来现场 湖里街道华昌路132号",
-      "district": "湖里区",
-      "venue": "Ovogo旺来现场",
-      "priceMin": 219,
-      "priceText": "219.0元起",
-      "summary": "康士坦的变化球「犬的视线」2026巡演 厦门站。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "话剧戏剧",
-        "戏剧-话剧",
-        "湖里区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38122443/",
-      "bookingUrl": "https://www.douban.com/event/38122443/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/b83eae776b0b209.jpg",
-      "sourceDateText": "12月23日 周三 20:00-21:30",
-      "dateNote": "",
-      "detailType": "戏剧-话剧",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
       "id": "douban-38186413",
       "title": "【放映类项目，非现场演出，请谨慎购买】2026年12月24日【高清放映】《华丽上班族之生活与生存》",
       "category": "culture",
@@ -2638,18 +2557,18 @@
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-30T12:34:51.565Z",
-    "lastSuccessAt": "2026-12-30T12:34:51.565Z",
-    "lastAttemptAt": "2026-12-30T12:34:51.565Z",
-    "windowStart": "2026-12-30T00:00:00+08:00",
-    "windowEnd": "2027-02-28T23:59:59+08:00",
+    "collectedAt": "2026-12-30T18:32:56.389Z",
+    "lastSuccessAt": "2026-12-30T18:32:56.389Z",
+    "lastAttemptAt": "2026-12-30T18:32:56.389Z",
+    "windowStart": "2026-12-31T00:00:00+08:00",
+    "windowEnd": "2027-03-01T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
         "count": 432,
         "message": "读取列表页发现 432 条链接，新增 3 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-30T12:34:51.436Z",
+        "checkedAt": "2026-12-30T18:32:56.326Z",
         "detailParsed": 3,
         "detailSkipped": 0
       },
@@ -2658,7 +2577,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-30T12:34:51.565Z"
+        "checkedAt": "2026-12-30T18:32:56.389Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -2676,7 +2595,7 @@
       }
     ],
     "refreshing": false,
-    "total": 101,
+    "total": 98,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
