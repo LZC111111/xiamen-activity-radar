@@ -2611,22 +2611,46 @@
       "sourceDateText": "01月02日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38249617",
+      "title": "来疯喜剧古地石店｜「跨年特辑」《新·年欢玩会》跨年喜剧秀 脱口秀+漫才+即兴喜剧 12月31日@古地石",
+      "category": "culture",
+      "start": "2026-12-31T12:00:00+08:00",
+      "end": "2026-12-31T12:00:00+08:00",
+      "address": "来疯喜剧古地石店｜「跨年特辑」《新·年欢玩会》跨年喜剧秀 脱口秀+漫才+即兴喜剧 12月31日@古地石 12月31日 22:30-23:59 ¥ 156.0",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "来疯喜剧古地石店｜「跨年特辑」《新·年欢玩会》跨年喜剧秀 脱口秀+漫才+即兴喜剧 12月31日@古地石。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38249617/?icn=list-shopitem",
+      "bookingUrl": "https://www.douban.com/event/38249617/?icn=list-shopitem",
+      "updatedAt": "2026-12-30T06:46:11.370Z",
+      "posterUrl": "",
+      "sourceDateText": "12月31日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-30T00:31:01.330Z",
-    "lastSuccessAt": "2026-12-30T00:31:01.330Z",
-    "lastAttemptAt": "2026-12-30T00:31:01.330Z",
+    "collectedAt": "2026-12-30T06:46:31.016Z",
+    "lastSuccessAt": "2026-12-30T06:46:31.016Z",
+    "lastAttemptAt": "2026-12-30T06:46:31.016Z",
     "windowStart": "2026-12-30T00:00:00+08:00",
     "windowEnd": "2027-02-28T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
-        "count": 416,
-        "message": "读取列表页发现 416 条链接，新增 3 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-30T00:31:01.231Z",
-        "detailParsed": 3,
+        "count": 448,
+        "message": "读取列表页发现 448 条链接，新增 4 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-30T06:46:30.930Z",
+        "detailParsed": 4,
         "detailSkipped": 0
       },
       {
@@ -2634,7 +2658,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-30T00:31:01.329Z"
+        "checkedAt": "2026-12-30T06:46:31.016Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -2652,7 +2676,7 @@
       }
     ],
     "refreshing": false,
-    "total": 100,
+    "total": 101,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
