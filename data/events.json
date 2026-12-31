@@ -503,32 +503,6 @@
       "detailType": ""
     },
     {
-      "id": "douban-37695182",
-      "title": "帽子戏法-魔术脱口秀《白日梦》高分经典·互动喜剧【古地石专场】",
-      "category": "comedy",
-      "start": "2026-12-05T20:00:00+08:00",
-      "end": "2026-12-24T21:30:00+08:00",
-      "address": "厦门 湖里区 帽子新空间剧场(帽子戏法·古地石店) 金山街道金边路568号航空古地石广场A区G层G05室(A区进大堂下G层左侧)",
-      "district": "湖里区",
-      "venue": "帽子新空间剧场(帽子戏法·古地石店)",
-      "priceMin": 98,
-      "priceText": "98.00元起",
-      "summary": "帽子戏法-魔术脱口秀《白日梦》高分经典·互动喜剧【古地石专场】。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "喜剧脱口秀",
-        "喜剧-脱口秀",
-        "湖里区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/37695182/",
-      "bookingUrl": "https://www.douban.com/event/37695182/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/7cb6de82f7d5562.jpg",
-      "sourceDateText": "12月05日 周六 20:00 ~ 12月24日 周四 21:30",
-      "dateNote": "来源展示的是活动日期区间，不能据此认定每天均有场次；请在原始页面核对具体场次。",
-      "detailType": ""
-    },
-    {
       "id": "douban-38160780",
       "title": "亲子爆款 ▪ 喜剧魔术互动秀 · 《章鱼和他的朋友们》亲子档 | 圣墨剧场",
       "category": "comedy",
@@ -900,88 +874,6 @@
       "sourceDateText": "12月20日 周日 19:30 ~ 12月27日 周日 19:30",
       "dateNote": "来源展示的是活动日期区间，不能据此认定每天均有场次；请在原始页面核对具体场次。",
       "detailType": "戏剧-话剧",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
-      "id": "douban-38186413",
-      "title": "【放映类项目，非现场演出，请谨慎购买】2026年12月24日【高清放映】《华丽上班族之生活与生存》",
-      "category": "culture",
-      "start": "2026-12-24T19:30:00+08:00",
-      "end": "2026-12-24T21:30:00+08:00",
-      "address": "厦门 思明区 闽南大戏院 会展北片区横三路(国际会议中心酒店北侧)",
-      "district": "思明区",
-      "venue": "闽南大戏院",
-      "priceMin": 120,
-      "priceText": "120.0元",
-      "summary": "【放映类项目，非现场演出，请谨慎购买】2026年12月24日【高清放映】《华丽上班族之生活与生存》。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "文化活动",
-        "其他",
-        "高清放映",
-        "思明区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38186413/",
-      "bookingUrl": "https://www.douban.com/event/38186413/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/9356364447333d7.jpg",
-      "sourceDateText": "12月24日 周四 19:30-21:30",
-      "dateNote": "",
-      "detailType": "其他",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
-      "id": "douban-38144274",
-      "title": "2026年12月24日“极夜狂想”—柴赛铜奖斯坦尼斯拉夫·科尔恰金钢琴独奏会",
-      "category": "music",
-      "start": "2026-12-24T19:30:00+08:00",
-      "end": "2026-12-24T21:30:00+08:00",
-      "address": "厦门 思明区 闽南大戏院 会展北片区横三路(国际会议中心酒店北侧)",
-      "district": "思明区",
-      "venue": "闽南大戏院",
-      "priceMin": 80,
-      "priceText": "80.0元起",
-      "summary": "2026年12月24日“极夜狂想”—柴赛铜奖斯坦尼斯拉夫·科尔恰金钢琴独奏会。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "音乐会",
-        "音乐-音乐会",
-        "思明区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38144274/",
-      "bookingUrl": "https://www.douban.com/event/38144274/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img3.doubanio.com/pview/event_poster/median/public/b70b607ef7ef4d8.jpg",
-      "sourceDateText": "12月24日 周四 19:30-21:30",
-      "dateNote": "",
-      "detailType": "音乐-音乐会",
-      "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
-    },
-    {
-      "id": "douban-38121686",
-      "title": "奥地利维也纳新年之声交响乐团《新年音乐会》",
-      "category": "music",
-      "start": "2026-12-24T20:00:00+08:00",
-      "end": "2026-12-24T22:00:00+08:00",
-      "address": "厦门 集美区 嘉庚剧院 杏林湾路368号",
-      "district": "集美区",
-      "venue": "嘉庚剧院",
-      "priceMin": 180,
-      "priceText": "180.0元起",
-      "summary": "奥地利维也纳新年之声交响乐团《新年音乐会》。活动时间、费用和入场条件请以原始活动页面及主办方最新说明为准。",
-      "tags": [
-        "音乐会",
-        "音乐-音乐会",
-        "集美区"
-      ],
-      "sourceName": "豆瓣同城·厦门",
-      "sourceUrl": "https://www.douban.com/event/38121686/",
-      "bookingUrl": "https://www.douban.com/event/38121686/ticket_auth",
-      "updatedAt": "2026-12-05T07:57:35.012Z",
-      "posterUrl": "https://img2.doubanio.com/pview/event_poster/median/public/0f19313123c89ee.jpg",
-      "sourceDateText": "12月24日 周四 20:00-22:00",
-      "dateNote": "",
-      "detailType": "音乐-音乐会",
       "detailsUpdatedAt": "2026-12-05T07:57:35.012Z"
     },
     {
@@ -2602,22 +2494,46 @@
       "sourceDateText": "01月01日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-37500240",
+      "title": "来疯喜剧 | 爆笑主持互动 笑笑聊天互动式专场《情人劫》 1月27日 脱口秀@SM三期",
+      "category": "culture",
+      "start": "2027-01-27T12:00:00+08:00",
+      "end": "2027-01-27T12:00:00+08:00",
+      "address": "来疯喜剧 | 爆笑主持互动 笑笑聊天互动式专场《情人劫》 1月27日 脱口秀@SM三期 01月27日 20:00-21:00 ¥ 150.00",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "来疯喜剧 | 爆笑主持互动 笑笑聊天互动式专场《情人劫》 1月27日 脱口秀@SM三期。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/37500240/?icn=list-shopitem",
+      "bookingUrl": "https://www.douban.com/event/37500240/?icn=list-shopitem",
+      "updatedAt": "2026-12-31T18:32:24.662Z",
+      "posterUrl": "",
+      "sourceDateText": "1月27日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-31T12:39:22.681Z",
-    "lastSuccessAt": "2026-12-31T12:39:22.681Z",
-    "lastAttemptAt": "2026-12-31T12:39:22.681Z",
-    "windowStart": "2026-12-31T00:00:00+08:00",
-    "windowEnd": "2027-03-01T23:59:59+08:00",
+    "collectedAt": "2026-12-31T18:32:37.468Z",
+    "lastSuccessAt": "2026-12-31T18:32:37.468Z",
+    "lastAttemptAt": "2026-12-31T18:32:37.468Z",
+    "windowStart": "2027-01-01T00:00:00+08:00",
+    "windowEnd": "2027-03-02T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
-        "status": "partial",
-        "count": 420,
-        "message": "读取列表页发现 420 条链接，新增 4 条；详情字段待人工核对。；第 1 页请求失败：ReadTimeout",
-        "checkedAt": "2026-12-31T12:39:22.579Z",
-        "detailParsed": 4,
+        "status": "ok",
+        "count": 448,
+        "message": "读取列表页发现 448 条链接，新增 5 条；详情字段待人工核对。",
+        "checkedAt": "2026-12-31T18:32:37.334Z",
+        "detailParsed": 5,
         "detailSkipped": 0
       },
       {
@@ -2625,7 +2541,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-31T12:39:22.681Z"
+        "checkedAt": "2026-12-31T18:32:37.467Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -2643,7 +2559,7 @@
       }
     ],
     "refreshing": false,
-    "total": 100,
+    "total": 97,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
