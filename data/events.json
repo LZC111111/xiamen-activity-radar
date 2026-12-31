@@ -2557,9 +2557,9 @@
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-30T18:32:56.389Z",
-    "lastSuccessAt": "2026-12-30T18:32:56.389Z",
-    "lastAttemptAt": "2026-12-30T18:32:56.389Z",
+    "collectedAt": "2026-12-31T00:31:03.025Z",
+    "lastSuccessAt": "2026-12-31T00:31:03.025Z",
+    "lastAttemptAt": "2026-12-31T00:31:03.025Z",
     "windowStart": "2026-12-31T00:00:00+08:00",
     "windowEnd": "2027-03-01T23:59:59+08:00",
     "sources": [
@@ -2568,7 +2568,7 @@
         "status": "ok",
         "count": 432,
         "message": "读取列表页发现 432 条链接，新增 3 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-30T18:32:56.326Z",
+        "checkedAt": "2026-12-31T00:31:02.921Z",
         "detailParsed": 3,
         "detailSkipped": 0
       },
@@ -2577,7 +2577,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-30T18:32:56.389Z"
+        "checkedAt": "2026-12-31T00:31:03.025Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
