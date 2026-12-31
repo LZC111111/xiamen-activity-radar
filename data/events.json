@@ -2578,21 +2578,45 @@
       "sourceDateText": "01月01日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-37940539",
+      "title": "【二狗旗下】一支麦脱口秀每月爆笑上演｜【福建大巡演-厦门站】｜爆笑拼盘精品秀｜开心互动&约会交友",
+      "category": "culture",
+      "start": "2027-01-01T12:00:00+08:00",
+      "end": "2027-01-01T12:00:00+08:00",
+      "address": "【二狗旗下】一支麦脱口秀每月爆笑上演｜【福建大巡演-厦门站】｜爆笑拼盘精品秀｜开心互动&约会交友 时间： 2027年01月01日 周五 16:30-21:00 地点： 湖里区\n            一支麦脱口秀-寰映影城 湖里街道远航路77号海上世... 费用： 128.00元起 发起： 猫眼演出 1人参加 0人感兴趣",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "【二狗旗下】一支麦脱口秀每月爆笑上演｜【福建大巡演-厦门站】｜爆笑拼盘精品秀｜开心互动&约会交友。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/37940539/",
+      "bookingUrl": "https://www.douban.com/event/37940539/",
+      "updatedAt": "2026-12-31T12:38:59.618Z",
+      "posterUrl": "",
+      "sourceDateText": "01月01日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-31T06:48:20.442Z",
-    "lastSuccessAt": "2026-12-31T06:48:20.442Z",
-    "lastAttemptAt": "2026-12-31T06:48:20.442Z",
+    "collectedAt": "2026-12-31T12:39:22.681Z",
+    "lastSuccessAt": "2026-12-31T12:39:22.681Z",
+    "lastAttemptAt": "2026-12-31T12:39:22.681Z",
     "windowStart": "2026-12-31T00:00:00+08:00",
     "windowEnd": "2027-03-01T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
-        "status": "ok",
-        "count": 432,
-        "message": "读取列表页发现 432 条链接，新增 4 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-31T06:48:20.345Z",
+        "status": "partial",
+        "count": 420,
+        "message": "读取列表页发现 420 条链接，新增 4 条；详情字段待人工核对。；第 1 页请求失败：ReadTimeout",
+        "checkedAt": "2026-12-31T12:39:22.579Z",
         "detailParsed": 4,
         "detailSkipped": 0
       },
@@ -2601,7 +2625,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-31T06:48:20.442Z"
+        "checkedAt": "2026-12-31T12:39:22.681Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -2619,7 +2643,7 @@
       }
     ],
     "refreshing": false,
-    "total": 99,
+    "total": 100,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
