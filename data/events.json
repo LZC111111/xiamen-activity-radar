@@ -2518,22 +2518,46 @@
       "sourceDateText": "1月27日",
       "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
       "detailType": ""
+    },
+    {
+      "id": "douban-38191168",
+      "title": "来疯喜剧 | 喜剧新势力·挑战赛 线下沉浸式脱口秀竞演综艺 1月24日 @SM三期",
+      "category": "culture",
+      "start": "2027-01-24T12:00:00+08:00",
+      "end": "2027-01-24T12:00:00+08:00",
+      "address": "来疯喜剧 | 喜剧新势力·挑战赛 线下沉浸式脱口秀竞演综艺 1月24日 @SM三期 01月24日 19:30-21:00 ¥ 69.0",
+      "district": "",
+      "venue": "",
+      "priceMin": null,
+      "priceText": "",
+      "summary": "来疯喜剧 | 喜剧新势力·挑战赛 线下沉浸式脱口秀竞演综艺 1月24日 @SM三期。时间、费用和入场条件请以原始活动页面为准。",
+      "tags": [
+        "豆瓣同城"
+      ],
+      "sourceName": "豆瓣同城·厦门",
+      "sourceUrl": "https://www.douban.com/event/38191168/?icn=list-shopitem",
+      "bookingUrl": "https://www.douban.com/event/38191168/?icn=list-shopitem",
+      "updatedAt": "2027-01-01T00:32:47.582Z",
+      "posterUrl": "",
+      "sourceDateText": "1月24日",
+      "dateNote": "来源为列表页日期，具体场次请查看原始页面。",
+      "detailType": ""
     }
   ],
   "meta": {
-    "collectedAt": "2026-12-31T18:32:37.468Z",
-    "lastSuccessAt": "2026-12-31T18:32:37.468Z",
-    "lastAttemptAt": "2026-12-31T18:32:37.468Z",
+    "collectedAt": "2027-01-01T00:33:04.352Z",
+    "lastSuccessAt": "2027-01-01T00:33:04.352Z",
+    "lastAttemptAt": "2027-01-01T00:33:04.352Z",
     "windowStart": "2027-01-01T00:00:00+08:00",
     "windowEnd": "2027-03-02T23:59:59+08:00",
     "sources": [
       {
         "name": "豆瓣同城·厦门",
         "status": "ok",
-        "count": 448,
-        "message": "读取列表页发现 448 条链接，新增 5 条；详情字段待人工核对。",
-        "checkedAt": "2026-12-31T18:32:37.334Z",
-        "detailParsed": 5,
+        "count": 432,
+        "message": "读取列表页发现 432 条链接，新增 4 条；详情字段待人工核对。",
+        "checkedAt": "2027-01-01T00:33:04.239Z",
+        "detailParsed": 4,
         "detailSkipped": 0
       },
       {
@@ -2541,7 +2565,7 @@
         "status": "ok",
         "count": 2,
         "message": "读取补录表：新增 2 条，更新 0 条。",
-        "checkedAt": "2026-12-31T18:32:37.467Z"
+        "checkedAt": "2027-01-01T00:33:04.352Z"
       },
       {
         "name": "厦门市文化馆·近期展览",
@@ -2559,7 +2583,7 @@
       }
     ],
     "refreshing": false,
-    "total": 97,
+    "total": 98,
     "timezone": "Asia/Shanghai",
     "coverage": "公开来源中已收录、日期明确且与未来两个月相交的厦门活动；非全市全量，非实时票务库存。",
     "refreshIntervalHours": 6,
